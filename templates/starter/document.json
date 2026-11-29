@@ -1,0 +1,55 @@
+{
+    "schema": 1,
+    "site": { "name": "Your website", "lang": "en" },
+    "theme": {
+        "colors": { "primary": "#d9541e", "background": "#fbfaf7", "text": "#16181d", "surface": "#ffffff" },
+        "fonts": { "heading": "inter", "body": "inter" },
+        "radius": "md"
+    },
+    "nav": {
+        "links": [
+            { "label": "About", "href": "#s-about" },
+            { "label": "Contact", "href": "#s-contact" }
+        ],
+        "cta": { "label": "Get in touch", "href": "#s-contact" }
+    },
+    "pages": [
+        {
+            "id": "p-home",
+            "slug": "/",
+            "title": "Home",
+            "seo": { "description": "" },
+            "sections": [
+                {
+                    "id": "s-hero", "type": "hero", "variant": "split",
+                    "props": {
+                        "heading": "Welcome to your new website",
+                        "text": "Say in one or two sentences what you do and who it's for.",
+                        "primary": { "label": "Get in touch", "href": "#s-contact" }
+                    }
+                },
+                {
+                    "id": "s-highlights", "type": "features", "variant": "grid",
+                    "props": { "heading": "What we offer" },
+                    "items": [
+                        { "id": "i-1", "title": "First highlight", "text": "Describe something people love about you." },
+                        { "id": "i-2", "title": "Second highlight", "text": "Another reason to choose you." },
+                        { "id": "i-3", "title": "Third highlight", "text": "Keep each one short and specific." }
+                    ]
+                },
+                {
+                    "id": "s-about", "type": "text", "variant": "left",
+                    "props": {
+                        "heading": "About",
+                        "body": "Tell your story here. Who you are, how you started and what you care about.\n\nA second paragraph can cover what makes you different."
+                    }
+                },
+                {
+                    "id": "s-contact", "type": "contact", "variant": "simple",
+                    "props": { "heading": "Contact", "text": "We'd love to hear from you.", "email": "hello@example.com" }
+                }
+            ]
+        }
+    ],
+    "footer": { "text": "", "social": [] }
+}
