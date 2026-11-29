@@ -1,0 +1,200 @@
+{
+    "schema": 1,
+    "site": {
+        "name": "Plumber",
+        "lang": "en"
+    },
+    "theme": {
+        "colors": {
+            "primary": "#1d5bd8",
+            "background": "#f6f8fc",
+            "text": "#0d1526",
+            "surface": "#ffffff"
+        },
+        "fonts": {
+            "heading": "manrope",
+            "body": "manrope"
+        },
+        "radius": "md"
+    },
+    "nav": {
+        "links": [
+            {
+                "label": "Services",
+                "href": "#s-services"
+            },
+            {
+                "label": "About",
+                "href": "#s-about"
+            },
+            {
+                "label": "Contact",
+                "href": "#s-contact"
+            }
+        ],
+        "cta": {
+            "label": "Get a quote",
+            "href": "#s-contact"
+        }
+    },
+    "pages": [
+        {
+            "id": "p-home",
+            "slug": "/",
+            "title": "Home",
+            "seo": {
+                "description": ""
+            },
+            "sections": [
+                {
+                    "id": "s-hero",
+                    "type": "hero",
+                    "variant": "split",
+                    "props": {
+                        "eyebrow": "Plumbing and heating",
+                        "heading": "Reliable plumbing, done right the first time",
+                        "text": "Repairs, installations and emergency call-outs from a local plumber you can trust.",
+                        "primary": {
+                            "label": "Get a quote",
+                            "href": "#s-contact"
+                        },
+                        "secondary": {
+                            "label": "Our services",
+                            "href": "#s-services"
+                        },
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-services",
+                    "type": "features",
+                    "variant": "grid",
+                    "props": {
+                        "eyebrow": "Services",
+                        "heading": "What we do",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-services-1",
+                            "title": "Repairs",
+                            "text": "Leaks, drips and blockages fixed fast."
+                        },
+                        {
+                            "id": "s-services-2",
+                            "title": "Bathrooms",
+                            "text": "Full bathroom fitting from start to finish."
+                        },
+                        {
+                            "id": "s-services-3",
+                            "title": "Heating",
+                            "text": "Boiler servicing, repairs and installation."
+                        },
+                        {
+                            "id": "s-services-4",
+                            "title": "Emergencies",
+                            "text": "Fast response when you need it most."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-about",
+                    "type": "text",
+                    "variant": "image",
+                    "props": {
+                        "eyebrow": "About",
+                        "heading": "Local and dependable",
+                        "body": "We turn up when we say we will, explain the job clearly and leave your home as we found it.\n\nEvery job comes with a written quote, so there are no surprises.",
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-process",
+                    "type": "steps",
+                    "variant": "row",
+                    "props": {
+                        "eyebrow": "How it works",
+                        "heading": "Getting started is easy",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-process-1",
+                            "title": "Request a quote",
+                            "text": "Tell us what you need."
+                        },
+                        {
+                            "id": "s-process-2",
+                            "title": "We visit",
+                            "text": "We take a look and agree the work and price."
+                        },
+                        {
+                            "id": "s-process-3",
+                            "title": "Job done",
+                            "text": "Tidy, reliable work, on time."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-faq",
+                    "type": "faq",
+                    "variant": "split",
+                    "props": {
+                        "eyebrow": "FAQ",
+                        "heading": "Questions, answered",
+                        "tone": "default"
+                    },
+                    "items": [
+                        {
+                            "id": "s-faq-1",
+                            "question": "Which areas do you cover?",
+                            "answer": "We cover the local area and surrounding towns. Get in touch and we will confirm."
+                        },
+                        {
+                            "id": "s-faq-2",
+                            "question": "Do you give free quotes?",
+                            "answer": "Yes. We will visit or talk it through and give you a clear, written quote."
+                        },
+                        {
+                            "id": "s-faq-3",
+                            "question": "Are you insured?",
+                            "answer": "Yes, fully insured, and all work is guaranteed."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-cta",
+                    "type": "cta",
+                    "variant": "band",
+                    "props": {
+                        "heading": "Ready when you are",
+                        "text": "Tell us what you need and we will get back to you quickly.",
+                        "link": {
+                            "label": "Get a quote",
+                            "href": "#s-contact"
+                        },
+                        "tone": "inverse"
+                    }
+                },
+                {
+                    "id": "s-contact",
+                    "type": "contact",
+                    "variant": "simple",
+                    "props": {
+                        "eyebrow": "Contact",
+                        "heading": "Get in touch",
+                        "text": "We would love to hear from you.",
+                        "email": "hello@example.com",
+                        "phone": "+1 555 0100",
+                        "address": "12 Example Street\nYour town",
+                        "tone": "alt"
+                    }
+                }
+            ]
+        }
+    ],
+    "footer": {
+        "text": "",
+        "social": []
+    }
+}

@@ -1,0 +1,243 @@
+{
+    "schema": 1,
+    "site": {
+        "name": "Bakery",
+        "lang": "en"
+    },
+    "theme": {
+        "colors": {
+            "primary": "#58682b",
+            "background": "#f4f2e9",
+            "text": "#23261a",
+            "surface": "#fbfaf4"
+        },
+        "fonts": {
+            "heading": "fraunces",
+            "body": "manrope"
+        },
+        "radius": "md"
+    },
+    "nav": {
+        "links": [
+            {
+                "label": "Menu",
+                "href": "#s-menu"
+            },
+            {
+                "label": "About",
+                "href": "#s-about"
+            },
+            {
+                "label": "Hours",
+                "href": "#s-hours"
+            },
+            {
+                "label": "Contact",
+                "href": "#s-contact"
+            }
+        ],
+        "cta": {
+            "label": "Order a cake",
+            "href": "#s-contact"
+        }
+    },
+    "pages": [
+        {
+            "id": "p-home",
+            "slug": "/",
+            "title": "Home",
+            "seo": {
+                "description": ""
+            },
+            "sections": [
+                {
+                    "id": "s-hero",
+                    "type": "hero",
+                    "variant": "cover",
+                    "props": {
+                        "eyebrow": "Bakery and pâtisserie",
+                        "heading": "Baked fresh, every single morning",
+                        "text": "Slow-fermented bread, laminated pastries and celebration cakes, made by hand.",
+                        "primary": {
+                            "label": "Order a cake",
+                            "href": "#s-contact"
+                        },
+                        "secondary": {
+                            "label": "View the menu",
+                            "href": "#s-menu"
+                        },
+                        "note": "Open every day",
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-about",
+                    "type": "text",
+                    "variant": "image-left",
+                    "props": {
+                        "eyebrow": "About",
+                        "heading": "How we bake",
+                        "body": "Our sourdough ferments for a full day and night before it meets the oven. Our pastries are laminated by hand with real butter.\n\nWe bake small batches through the morning, so come early for the best choice.",
+                        "tone": "alt"
+                    }
+                },
+                {
+                    "id": "s-menu",
+                    "type": "pricelist",
+                    "variant": "menu",
+                    "props": {
+                        "eyebrow": "Menu",
+                        "heading": "On the menu",
+                        "note": "Please tell us about any allergies when you order.",
+                        "tone": "default"
+                    },
+                    "items": [
+                        {
+                            "id": "s-menu-1",
+                            "name": "Country sourdough",
+                            "description": "Our signature loaf, 36 hour ferment",
+                            "price": "7",
+                            "category": "Bread",
+                            "tag": "Popular"
+                        },
+                        {
+                            "id": "s-menu-2",
+                            "name": "Seeded rye",
+                            "description": "Dense, nutty, keeps for days",
+                            "price": "6",
+                            "category": "Bread"
+                        },
+                        {
+                            "id": "s-menu-3",
+                            "name": "Baguette",
+                            "description": "Crisp crust, open crumb",
+                            "price": "3",
+                            "category": "Bread"
+                        },
+                        {
+                            "id": "s-menu-4",
+                            "name": "Butter croissant",
+                            "description": "Laminated by hand",
+                            "price": "3",
+                            "category": "Pastries"
+                        },
+                        {
+                            "id": "s-menu-5",
+                            "name": "Pain au chocolat",
+                            "description": "Dark chocolate batons",
+                            "price": "3.5",
+                            "category": "Pastries"
+                        },
+                        {
+                            "id": "s-menu-6",
+                            "name": "Cinnamon bun",
+                            "description": "Cardamom, brown sugar",
+                            "price": "4",
+                            "category": "Pastries"
+                        },
+                        {
+                            "id": "s-menu-7",
+                            "name": "Celebration cake",
+                            "description": "Serves 12, order 48 hours ahead",
+                            "price": "45",
+                            "category": "Cakes"
+                        },
+                        {
+                            "id": "s-menu-8",
+                            "name": "Seasonal tart",
+                            "description": "Ask for this week's fruit",
+                            "price": "28",
+                            "category": "Cakes"
+                        }
+                    ]
+                },
+                {
+                    "id": "s-gallery",
+                    "type": "gallery",
+                    "variant": "mosaic",
+                    "props": {
+                        "eyebrow": "Gallery",
+                        "heading": "A look inside",
+                        "tone": "alt"
+                    },
+                    "items": []
+                },
+                {
+                    "id": "s-hours",
+                    "type": "hours",
+                    "variant": "card",
+                    "props": {
+                        "eyebrow": "Visit",
+                        "heading": "Opening hours",
+                        "text": "Walk-ins welcome. Book ahead for groups and weekends.",
+                        "note": "Hours may change on public holidays.",
+                        "tone": "inverse"
+                    },
+                    "items": [
+                        {
+                            "id": "s-hours-1",
+                            "days": "Monday to Thursday",
+                            "time": "12:00 to 22:00"
+                        },
+                        {
+                            "id": "s-hours-2",
+                            "days": "Friday and Saturday",
+                            "time": "12:00 to 23:00"
+                        },
+                        {
+                            "id": "s-hours-3",
+                            "days": "Sunday",
+                            "time": "12:00 to 21:00"
+                        }
+                    ]
+                },
+                {
+                    "id": "s-faq",
+                    "type": "faq",
+                    "variant": "centered",
+                    "props": {
+                        "eyebrow": "FAQ",
+                        "heading": "Questions, answered",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-faq-1",
+                            "question": "Do you take reservations?",
+                            "answer": "Yes. Call us or use the booking button and we will hold a table for you."
+                        },
+                        {
+                            "id": "s-faq-2",
+                            "question": "Do you cater for dietary needs?",
+                            "answer": "Many dishes are vegetarian, vegan or gluten free, and our team is happy to adapt where we can. Tell us about allergies when you order."
+                        },
+                        {
+                            "id": "s-faq-3",
+                            "question": "Can we book for a group?",
+                            "answer": "We love groups. Get in touch and we will put together something special."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-contact",
+                    "type": "contact",
+                    "variant": "split",
+                    "props": {
+                        "eyebrow": "Contact",
+                        "heading": "Find us",
+                        "text": "We would love to hear from you.",
+                        "email": "hello@example.com",
+                        "phone": "+1 555 0100",
+                        "address": "12 Example Street\nYour town",
+                        "hours": "Monday to Thursday: 12:00 to 22:00\nFriday and Saturday: 12:00 to 23:00\nSunday: 12:00 to 21:00",
+                        "tone": "default"
+                    }
+                }
+            ]
+        }
+    ],
+    "footer": {
+        "text": "",
+        "social": []
+    }
+}

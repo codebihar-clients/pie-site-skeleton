@@ -1,0 +1,10 @@
+{
+    "name": "Waitlist",
+    "description": "Join the waitlist to get early access and be the first to know when we launch.",
+    "type": "tech",
+    "type_label": "Tech",
+    "subtype": "waitlist",
+    "subtype_label": "Waitlist",
+    "sort": 123,
+    "preview": "preview.jpg"
+}

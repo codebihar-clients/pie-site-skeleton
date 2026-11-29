@@ -1,0 +1,10 @@
+{
+    "name": "Cleaning",
+    "description": "Regular, deep and end-of-tenancy cleaning by a friendly, vetted team.",
+    "type": "home",
+    "type_label": "Home Services",
+    "subtype": "cleaning",
+    "subtype_label": "Cleaning",
+    "sort": 82,
+    "preview": "preview.jpg"
+}

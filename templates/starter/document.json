@@ -1,55 +1,195 @@
 {
     "schema": 1,
-    "site": { "name": "Your website", "lang": "en" },
+    "site": {
+        "name": "Your website",
+        "lang": "en"
+    },
     "theme": {
-        "colors": { "primary": "#d9541e", "background": "#fbfaf7", "text": "#16181d", "surface": "#ffffff" },
-        "fonts": { "heading": "inter", "body": "inter" },
+        "colors": {
+            "primary": "#c8501d",
+            "background": "#faf7f2",
+            "text": "#1b1712",
+            "surface": "#ffffff"
+        },
+        "fonts": {
+            "heading": "fraunces",
+            "body": "inter"
+        },
         "radius": "md"
     },
     "nav": {
         "links": [
-            { "label": "About", "href": "#s-about" },
-            { "label": "Contact", "href": "#s-contact" }
+            {
+                "label": "Services",
+                "href": "#s-services"
+            },
+            {
+                "label": "About",
+                "href": "#s-about"
+            },
+            {
+                "label": "Contact",
+                "href": "#s-contact"
+            }
         ],
-        "cta": { "label": "Get in touch", "href": "#s-contact" }
+        "cta": {
+            "label": "Get in touch",
+            "href": "#s-contact"
+        }
     },
     "pages": [
         {
             "id": "p-home",
             "slug": "/",
             "title": "Home",
-            "seo": { "description": "" },
+            "seo": {
+                "description": ""
+            },
             "sections": [
                 {
-                    "id": "s-hero", "type": "hero", "variant": "split",
+                    "id": "s-hero",
+                    "type": "hero",
+                    "variant": "split",
                     "props": {
+                        "eyebrow": "Welcome",
                         "heading": "Welcome to your new website",
-                        "text": "Say in one or two sentences what you do and who it's for.",
-                        "primary": { "label": "Get in touch", "href": "#s-contact" }
+                        "text": "Say in one or two sentences what you do and who it is for.",
+                        "primary": {
+                            "label": "Get in touch",
+                            "href": "#s-contact"
+                        },
+                        "secondary": {
+                            "label": "Our services",
+                            "href": "#s-services"
+                        },
+                        "tone": "default"
                     }
                 },
                 {
-                    "id": "s-highlights", "type": "features", "variant": "grid",
-                    "props": { "heading": "What we offer" },
+                    "id": "s-services",
+                    "type": "features",
+                    "variant": "grid",
+                    "props": {
+                        "eyebrow": "Services",
+                        "heading": "What we do",
+                        "tone": "alt"
+                    },
                     "items": [
-                        { "id": "i-1", "title": "First highlight", "text": "Describe something people love about you." },
-                        { "id": "i-2", "title": "Second highlight", "text": "Another reason to choose you." },
-                        { "id": "i-3", "title": "Third highlight", "text": "Keep each one short and specific." }
+                        {
+                            "id": "s-services-1",
+                            "title": "First highlight",
+                            "text": "Describe something people love about you."
+                        },
+                        {
+                            "id": "s-services-2",
+                            "title": "Second highlight",
+                            "text": "Another reason to choose you."
+                        },
+                        {
+                            "id": "s-services-3",
+                            "title": "Third highlight",
+                            "text": "Keep each one short and specific."
+                        }
                     ]
                 },
                 {
-                    "id": "s-about", "type": "text", "variant": "left",
+                    "id": "s-about",
+                    "type": "text",
+                    "variant": "image",
                     "props": {
-                        "heading": "About",
-                        "body": "Tell your story here. Who you are, how you started and what you care about.\n\nA second paragraph can cover what makes you different."
+                        "eyebrow": "About",
+                        "heading": "About us",
+                        "body": "Tell your story here. Who you are, how you started and what you care about.\n\nA second paragraph can cover what makes you different.",
+                        "tone": "default"
                     }
                 },
                 {
-                    "id": "s-contact", "type": "contact", "variant": "simple",
-                    "props": { "heading": "Contact", "text": "We'd love to hear from you.", "email": "hello@example.com" }
+                    "id": "s-process",
+                    "type": "steps",
+                    "variant": "row",
+                    "props": {
+                        "eyebrow": "How it works",
+                        "heading": "Getting started is easy",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-process-1",
+                            "title": "Talk",
+                            "text": "A short call to understand what you need."
+                        },
+                        {
+                            "id": "s-process-2",
+                            "title": "Plan",
+                            "text": "A clear proposal with scope, timeline and price."
+                        },
+                        {
+                            "id": "s-process-3",
+                            "title": "Deliver",
+                            "text": "We do the work and keep you updated at every step."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-faq",
+                    "type": "faq",
+                    "variant": "split",
+                    "props": {
+                        "eyebrow": "FAQ",
+                        "heading": "Questions, answered",
+                        "tone": "default"
+                    },
+                    "items": [
+                        {
+                            "id": "s-faq-1",
+                            "question": "How do we get started?",
+                            "answer": "Book a short call. We will listen, ask a few questions and follow up with a clear proposal."
+                        },
+                        {
+                            "id": "s-faq-2",
+                            "question": "Do you work with small businesses?",
+                            "answer": "Yes. We work with teams of every size and shape the work to fit your stage and budget."
+                        },
+                        {
+                            "id": "s-faq-3",
+                            "question": "How do you charge?",
+                            "answer": "Most work is quoted as a fixed project price, ongoing support is billed monthly. No surprises."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-cta",
+                    "type": "cta",
+                    "variant": "band",
+                    "props": {
+                        "heading": "Ready when you are",
+                        "text": "Tell us what you need and we will get back to you quickly.",
+                        "link": {
+                            "label": "Get in touch",
+                            "href": "#s-contact"
+                        },
+                        "tone": "inverse"
+                    }
+                },
+                {
+                    "id": "s-contact",
+                    "type": "contact",
+                    "variant": "simple",
+                    "props": {
+                        "eyebrow": "Contact",
+                        "heading": "Get in touch",
+                        "text": "We would love to hear from you.",
+                        "email": "hello@example.com",
+                        "phone": "+1 555 0100",
+                        "address": "12 Example Street\nYour town",
+                        "tone": "alt"
+                    }
                 }
             ]
         }
     ],
-    "footer": { "text": "", "social": [] }
+    "footer": {
+        "text": "",
+        "social": []
+    }
 }

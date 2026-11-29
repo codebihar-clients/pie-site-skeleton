@@ -1,0 +1,10 @@
+{
+    "name": "Restaurant",
+    "description": "A neighbourhood restaurant cooking with the seasons, from good local produce.",
+    "type": "food",
+    "type_label": "Food & Drink",
+    "subtype": "restaurant",
+    "subtype_label": "Restaurant",
+    "sort": 10,
+    "preview": "preview.jpg"
+}

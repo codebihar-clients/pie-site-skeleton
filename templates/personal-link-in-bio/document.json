@@ -1,0 +1,81 @@
+{
+    "schema": 1,
+    "site": {
+        "name": "Link in bio",
+        "lang": "en"
+    },
+    "theme": {
+        "colors": {
+            "primary": "#6a3df0",
+            "background": "#f8f6ff",
+            "text": "#160f2b",
+            "surface": "#ffffff"
+        },
+        "fonts": {
+            "heading": "outfit",
+            "body": "outfit"
+        },
+        "radius": "lg"
+    },
+    "nav": {
+        "links": []
+    },
+    "pages": [
+        {
+            "id": "p-home",
+            "slug": "/",
+            "title": "Home",
+            "seo": {
+                "description": ""
+            },
+            "sections": [
+                {
+                    "id": "s-links",
+                    "type": "links",
+                    "variant": "stack",
+                    "props": {
+                        "heading": "Your name",
+                        "text": "One line about you. Creator, maker, dreamer.",
+                        "tone": "default"
+                    },
+                    "items": [
+                        {
+                            "id": "s-links-1",
+                            "link": {
+                                "label": "My latest project",
+                                "href": "https://example.com"
+                            },
+                            "text": "Take a look"
+                        },
+                        {
+                            "id": "s-links-2",
+                            "link": {
+                                "label": "Newsletter",
+                                "href": "https://example.com"
+                            },
+                            "text": "One email a week"
+                        },
+                        {
+                            "id": "s-links-3",
+                            "link": {
+                                "label": "Shop",
+                                "href": "https://example.com"
+                            }
+                        },
+                        {
+                            "id": "s-links-4",
+                            "link": {
+                                "label": "Get in touch",
+                                "href": "mailto:hello@example.com"
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "footer": {
+        "text": "",
+        "social": []
+    }
+}

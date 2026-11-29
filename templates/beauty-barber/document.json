@@ -1,0 +1,237 @@
+{
+    "schema": 1,
+    "site": {
+        "name": "Barber",
+        "lang": "en"
+    },
+    "theme": {
+        "colors": {
+            "primary": "#d9b47a",
+            "background": "#0f0f10",
+            "text": "#f3efe7",
+            "surface": "#19191b"
+        },
+        "fonts": {
+            "heading": "playfair",
+            "body": "inter"
+        },
+        "radius": "sm"
+    },
+    "nav": {
+        "links": [
+            {
+                "label": "Services",
+                "href": "#s-services"
+            },
+            {
+                "label": "About",
+                "href": "#s-about"
+            },
+            {
+                "label": "Prices",
+                "href": "#s-prices"
+            },
+            {
+                "label": "Contact",
+                "href": "#s-contact"
+            }
+        ],
+        "cta": {
+            "label": "Book a cut",
+            "href": "#s-contact"
+        }
+    },
+    "pages": [
+        {
+            "id": "p-home",
+            "slug": "/",
+            "title": "Home",
+            "seo": {
+                "description": ""
+            },
+            "sections": [
+                {
+                    "id": "s-hero",
+                    "type": "hero",
+                    "variant": "split",
+                    "props": {
+                        "eyebrow": "Barbershop",
+                        "heading": "Sharp cuts, classic shaves",
+                        "text": "Walk in or book ahead. Good conversation always included.",
+                        "primary": {
+                            "label": "Book a cut",
+                            "href": "#s-contact"
+                        },
+                        "secondary": {
+                            "label": "Our services",
+                            "href": "#s-services"
+                        },
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-services",
+                    "type": "features",
+                    "variant": "grid",
+                    "props": {
+                        "eyebrow": "Services",
+                        "heading": "What we do",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-services-1",
+                            "title": "Haircut",
+                            "text": "Clipper or scissor cut, finished properly."
+                        },
+                        {
+                            "id": "s-services-2",
+                            "title": "Skin fade",
+                            "text": "Clean, precise fades."
+                        },
+                        {
+                            "id": "s-services-3",
+                            "title": "Beard trim",
+                            "text": "Shape and tidy, hot towel included."
+                        },
+                        {
+                            "id": "s-services-4",
+                            "title": "Hot towel shave",
+                            "text": "A traditional straight razor shave."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-about",
+                    "type": "text",
+                    "variant": "image",
+                    "props": {
+                        "eyebrow": "About",
+                        "heading": "The shop",
+                        "body": "We are a neighbourhood barbershop with time for every client. No rush, no shortcuts.\n\nBook online to skip the wait, or drop in and grab a seat.",
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-prices",
+                    "type": "pricelist",
+                    "variant": "rows",
+                    "props": {
+                        "eyebrow": "Prices",
+                        "heading": "Simple, clear pricing",
+                        "note": "Prices are a guide. Ask us for a quote.",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-prices-1",
+                            "name": "Haircut",
+                            "price": "25"
+                        },
+                        {
+                            "id": "s-prices-2",
+                            "name": "Skin fade",
+                            "price": "28"
+                        },
+                        {
+                            "id": "s-prices-3",
+                            "name": "Beard trim",
+                            "price": "15"
+                        },
+                        {
+                            "id": "s-prices-4",
+                            "name": "Hot towel shave",
+                            "price": "30"
+                        }
+                    ]
+                },
+                {
+                    "id": "s-process",
+                    "type": "steps",
+                    "variant": "row",
+                    "props": {
+                        "eyebrow": "How it works",
+                        "heading": "Getting started is easy",
+                        "tone": "default"
+                    },
+                    "items": [
+                        {
+                            "id": "s-process-1",
+                            "title": "Book",
+                            "text": "Pick a service and a time that suits you."
+                        },
+                        {
+                            "id": "s-process-2",
+                            "title": "Relax",
+                            "text": "Sit back while we take care of you."
+                        },
+                        {
+                            "id": "s-process-3",
+                            "title": "Leave glowing",
+                            "text": "Walk out feeling your best."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-faq",
+                    "type": "faq",
+                    "variant": "split",
+                    "props": {
+                        "eyebrow": "FAQ",
+                        "heading": "Questions, answered",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-faq-1",
+                            "question": "How do I book?",
+                            "answer": "Use the contact details below or the booking button at the top of the page, and we will confirm a time with you."
+                        },
+                        {
+                            "id": "s-faq-2",
+                            "question": "Where are you based?",
+                            "answer": "Our address is in the contact section. Get in touch if you would like us to come to you."
+                        },
+                        {
+                            "id": "s-faq-3",
+                            "question": "What does it cost?",
+                            "answer": "Prices depend on what you need. Tell us a little about it and we will send a clear quote before anything starts."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-cta",
+                    "type": "cta",
+                    "variant": "band",
+                    "props": {
+                        "heading": "Ready when you are",
+                        "text": "Tell us what you need and we will get back to you quickly.",
+                        "link": {
+                            "label": "Book a cut",
+                            "href": "#s-contact"
+                        },
+                        "tone": "inverse"
+                    }
+                },
+                {
+                    "id": "s-contact",
+                    "type": "contact",
+                    "variant": "simple",
+                    "props": {
+                        "eyebrow": "Contact",
+                        "heading": "Get in touch",
+                        "text": "We would love to hear from you.",
+                        "email": "hello@example.com",
+                        "phone": "+1 555 0100",
+                        "address": "12 Example Street\nYour town",
+                        "tone": "alt"
+                    }
+                }
+            ]
+        }
+    ],
+    "footer": {
+        "text": "",
+        "social": []
+    }
+}

@@ -27,3 +27,4 @@ Homestead.yaml
 Thumbs.db
 /storage/app/pie-site.json
 /database/database.sqlite
+__pycache__/

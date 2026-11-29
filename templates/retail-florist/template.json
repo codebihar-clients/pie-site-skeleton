@@ -1,0 +1,10 @@
+{
+    "name": "Florist",
+    "description": "Seasonal bouquets, wedding flowers and same-day local delivery.",
+    "type": "retail",
+    "type_label": "Retail",
+    "subtype": "florist",
+    "subtype_label": "Florist",
+    "sort": 91,
+    "preview": "preview.jpg"
+}

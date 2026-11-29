@@ -1,0 +1,10 @@
+{
+    "name": "Tour operator",
+    "description": "Small group and private tours led by local guides.",
+    "type": "stays",
+    "type_label": "Travel & Stays",
+    "subtype": "tours",
+    "subtype_label": "Tour operator",
+    "sort": 112,
+    "preview": "preview.jpg"
+}

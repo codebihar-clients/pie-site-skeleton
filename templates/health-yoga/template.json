@@ -1,0 +1,10 @@
+{
+    "name": "Yoga studio",
+    "description": "Classes for every body and every level, in a warm and welcoming studio.",
+    "type": "health",
+    "type_label": "Health & Wellness",
+    "subtype": "yoga",
+    "subtype_label": "Yoga studio",
+    "sort": 23,
+    "preview": "preview.jpg"
+}

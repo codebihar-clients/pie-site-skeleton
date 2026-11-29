@@ -1,0 +1,10 @@
+{
+    "name": "B&B",
+    "description": "Comfortable rooms, homemade breakfast and the warmest welcome around.",
+    "type": "stays",
+    "type_label": "Travel & Stays",
+    "subtype": "bnb",
+    "subtype_label": "B&B",
+    "sort": 111,
+    "preview": "preview.jpg"
+}

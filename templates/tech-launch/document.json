@@ -1,0 +1,171 @@
+{
+    "schema": 1,
+    "site": {
+        "name": "Product launch",
+        "lang": "en"
+    },
+    "theme": {
+        "colors": {
+            "primary": "#ff5a36",
+            "background": "#111214",
+            "text": "#f5f5f4",
+            "surface": "#1b1c1f"
+        },
+        "fonts": {
+            "heading": "space-grotesk",
+            "body": "inter"
+        },
+        "radius": "md"
+    },
+    "nav": {
+        "links": [
+            {
+                "label": "Features",
+                "href": "#s-features"
+            },
+            {
+                "label": "How it works",
+                "href": "#s-how"
+            },
+            {
+                "label": "FAQ",
+                "href": "#s-faq"
+            }
+        ]
+    },
+    "pages": [
+        {
+            "id": "p-home",
+            "slug": "/",
+            "title": "Home",
+            "seo": {
+                "description": ""
+            },
+            "sections": [
+                {
+                    "id": "s-hero",
+                    "type": "hero",
+                    "variant": "centered",
+                    "props": {
+                        "eyebrow": "Introducing",
+                        "heading": "Meet the product we have been building",
+                        "text": "Designed from scratch to be faster, simpler and more delightful to use.",
+                        "primary": {
+                            "label": "Pre-order",
+                            "href": "#s-cta"
+                        },
+                        "secondary": {
+                            "label": "See features",
+                            "href": "#s-features"
+                        },
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-features",
+                    "type": "features",
+                    "variant": "grid",
+                    "props": {
+                        "eyebrow": "Features",
+                        "heading": "Everything you need, nothing you do not",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-features-1",
+                            "title": "Fast",
+                            "text": "Built for speed in everything it does."
+                        },
+                        {
+                            "id": "s-features-2",
+                            "title": "Simple",
+                            "text": "No manual needed."
+                        },
+                        {
+                            "id": "s-features-3",
+                            "title": "Beautiful",
+                            "text": "Every detail considered."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-how",
+                    "type": "steps",
+                    "variant": "row",
+                    "props": {
+                        "eyebrow": "How it works",
+                        "heading": "Up and running in minutes",
+                        "tone": "default"
+                    },
+                    "items": [
+                        {
+                            "id": "s-how-1",
+                            "title": "Sign up",
+                            "text": "Create an account in under a minute."
+                        },
+                        {
+                            "id": "s-how-2",
+                            "title": "Set up",
+                            "text": "Connect your tools and invite your team."
+                        },
+                        {
+                            "id": "s-how-3",
+                            "title": "Get going",
+                            "text": "Start seeing results from day one."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-faq",
+                    "type": "faq",
+                    "variant": "centered",
+                    "props": {
+                        "eyebrow": "FAQ",
+                        "heading": "Questions, answered",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-faq-1",
+                            "question": "Is there a free trial?",
+                            "answer": "Yes. Try everything free, no card required."
+                        },
+                        {
+                            "id": "s-faq-2",
+                            "question": "Can I cancel any time?",
+                            "answer": "Yes. Cancel from your account in a couple of clicks."
+                        },
+                        {
+                            "id": "s-faq-3",
+                            "question": "Who owns my data?",
+                            "answer": "You do. Export or delete it from your account at any time."
+                        },
+                        {
+                            "id": "s-faq-4",
+                            "question": "Do you offer support?",
+                            "answer": "Yes. Our team answers questions by email, usually within one working day."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-cta",
+                    "type": "cta",
+                    "variant": "band",
+                    "props": {
+                        "heading": "Ready to get started?",
+                        "text": "It only takes a minute.",
+                        "link": {
+                            "label": "Pre-order",
+                            "href": "mailto:hello@example.com"
+                        },
+                        "tone": "primary"
+                    }
+                }
+            ]
+        }
+    ],
+    "footer": {
+        "text": "",
+        "social": []
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "name": "Artist",
+    "description": "Original works, commissions and limited edition prints.",
+    "type": "creative",
+    "type_label": "Creative",
+    "subtype": "artist",
+    "subtype_label": "Artist",
+    "sort": 42,
+    "preview": "preview.jpg"
+}

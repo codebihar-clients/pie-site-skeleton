@@ -1,0 +1,10 @@
+{
+    "name": "Wedding",
+    "description": "Join us to celebrate our wedding. We cannot wait to see you there.",
+    "type": "events",
+    "type_label": "Events",
+    "subtype": "wedding",
+    "subtype_label": "Wedding",
+    "sort": 60,
+    "preview": "preview.jpg"
+}

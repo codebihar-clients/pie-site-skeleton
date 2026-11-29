@@ -1,0 +1,184 @@
+{
+    "schema": 1,
+    "site": {
+        "name": "Travel agency",
+        "lang": "en"
+    },
+    "theme": {
+        "colors": {
+            "primary": "#1d5bd8",
+            "background": "#f6f8fc",
+            "text": "#0d1526",
+            "surface": "#ffffff"
+        },
+        "fonts": {
+            "heading": "manrope",
+            "body": "manrope"
+        },
+        "radius": "md"
+    },
+    "nav": {
+        "links": [
+            {
+                "label": "About",
+                "href": "#s-about"
+            },
+            {
+                "label": "Gallery",
+                "href": "#s-gallery"
+            },
+            {
+                "label": "Contact",
+                "href": "#s-contact"
+            }
+        ],
+        "cta": {
+            "label": "Start planning",
+            "href": "#s-contact"
+        }
+    },
+    "pages": [
+        {
+            "id": "p-home",
+            "slug": "/",
+            "title": "Home",
+            "seo": {
+                "description": ""
+            },
+            "sections": [
+                {
+                    "id": "s-hero",
+                    "type": "hero",
+                    "variant": "cover",
+                    "props": {
+                        "eyebrow": "Travel specialists",
+                        "heading": "Trips planned around you",
+                        "text": "Tailor-made holidays, honeymoons and group travel, planned by people who have been there.",
+                        "primary": {
+                            "label": "Start planning",
+                            "href": "#s-contact"
+                        },
+                        "secondary": {
+                            "label": "Learn more",
+                            "href": "#s-about"
+                        },
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-about",
+                    "type": "text",
+                    "variant": "image",
+                    "props": {
+                        "eyebrow": "Welcome",
+                        "heading": "How we plan",
+                        "body": "We start with a conversation about you, then design a trip that fits your style and budget.\n\nYou travel knowing every detail has been taken care of.",
+                        "tone": "alt"
+                    }
+                },
+                {
+                    "id": "s-features",
+                    "type": "features",
+                    "variant": "grid",
+                    "props": {
+                        "eyebrow": "Highlights",
+                        "heading": "What to expect",
+                        "tone": "default"
+                    },
+                    "items": [
+                        {
+                            "id": "s-features-1",
+                            "title": "Tailor-made holidays",
+                            "text": "Itineraries built around what you love."
+                        },
+                        {
+                            "id": "s-features-2",
+                            "title": "Honeymoons",
+                            "text": "Unforgettable trips for two."
+                        },
+                        {
+                            "id": "s-features-3",
+                            "title": "Group travel",
+                            "text": "Families, friends and teams."
+                        },
+                        {
+                            "id": "s-features-4",
+                            "title": "Support while away",
+                            "text": "Help whenever you need it during your trip."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-gallery",
+                    "type": "gallery",
+                    "variant": "wide",
+                    "props": {
+                        "eyebrow": "Gallery",
+                        "heading": "Take a look",
+                        "tone": "alt"
+                    },
+                    "items": []
+                },
+                {
+                    "id": "s-faq",
+                    "type": "faq",
+                    "variant": "split",
+                    "props": {
+                        "eyebrow": "FAQ",
+                        "heading": "Questions, answered",
+                        "tone": "default"
+                    },
+                    "items": [
+                        {
+                            "id": "s-faq-1",
+                            "question": "What time is check-in?",
+                            "answer": "Check-in is from 15:00 and check-out is by 11:00. Ask us about early arrival."
+                        },
+                        {
+                            "id": "s-faq-2",
+                            "question": "Is breakfast included?",
+                            "answer": "Breakfast is available every morning. Let us know about dietary needs when you book."
+                        },
+                        {
+                            "id": "s-faq-3",
+                            "question": "Can I cancel?",
+                            "answer": "Please contact us and we will explain the cancellation terms for your booking."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-cta",
+                    "type": "cta",
+                    "variant": "band",
+                    "props": {
+                        "heading": "Ready to plan your stay?",
+                        "text": "Get in touch and we will help with everything.",
+                        "link": {
+                            "label": "Start planning",
+                            "href": "#s-contact"
+                        },
+                        "tone": "inverse"
+                    }
+                },
+                {
+                    "id": "s-contact",
+                    "type": "contact",
+                    "variant": "split",
+                    "props": {
+                        "eyebrow": "Contact",
+                        "heading": "Get in touch",
+                        "text": "We would love to hear from you.",
+                        "email": "hello@example.com",
+                        "phone": "+1 555 0100",
+                        "address": "12 Example Street\nYour town",
+                        "tone": "alt"
+                    }
+                }
+            ]
+        }
+    ],
+    "footer": {
+        "text": "",
+        "social": []
+    }
+}

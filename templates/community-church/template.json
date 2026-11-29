@@ -1,0 +1,10 @@
+{
+    "name": "Church",
+    "description": "Join us for Sunday services, groups during the week and a community that cares.",
+    "type": "community",
+    "type_label": "Community",
+    "subtype": "church",
+    "subtype_label": "Church",
+    "sort": 101,
+    "preview": "preview.jpg"
+}

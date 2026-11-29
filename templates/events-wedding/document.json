@@ -1,0 +1,161 @@
+{
+    "schema": 1,
+    "site": {
+        "name": "Wedding",
+        "lang": "en"
+    },
+    "theme": {
+        "colors": {
+            "primary": "#a9655c",
+            "background": "#fbf7f4",
+            "text": "#3a2a27",
+            "surface": "#ffffff"
+        },
+        "fonts": {
+            "heading": "cormorant",
+            "body": "outfit"
+        },
+        "radius": "lg"
+    },
+    "nav": {
+        "links": [
+            {
+                "label": "About",
+                "href": "#s-story"
+            },
+            {
+                "label": "Schedule",
+                "href": "#s-schedule"
+            },
+            {
+                "label": "Questions",
+                "href": "#s-faq"
+            }
+        ]
+    },
+    "pages": [
+        {
+            "id": "p-home",
+            "slug": "/",
+            "title": "Home",
+            "seo": {
+                "description": ""
+            },
+            "sections": [
+                {
+                    "id": "s-hero",
+                    "type": "hero",
+                    "variant": "centered",
+                    "props": {
+                        "eyebrow": "We are getting married",
+                        "heading": "Sam and Jordan",
+                        "text": "Join us to celebrate our wedding. We cannot wait to see you there.",
+                        "primary": {
+                            "label": "RSVP",
+                            "href": "#s-rsvp"
+                        },
+                        "secondary": {
+                            "label": "Schedule",
+                            "href": "#s-schedule"
+                        },
+                        "note": "Saturday 14 June  ·  The venue, town",
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-story",
+                    "type": "text",
+                    "variant": "center",
+                    "props": {
+                        "eyebrow": "About",
+                        "heading": "Our story",
+                        "body": "We met on a rainy afternoon and have been sharing umbrellas ever since.\n\nWe would love you to be part of our day. Details, timings and travel information are below.",
+                        "tone": "alt"
+                    }
+                },
+                {
+                    "id": "s-schedule",
+                    "type": "schedule",
+                    "variant": "list",
+                    "props": {
+                        "eyebrow": "Schedule",
+                        "heading": "The day",
+                        "date": "Saturday 14 June",
+                        "location": "The venue, town",
+                        "tone": "default"
+                    },
+                    "items": [
+                        {
+                            "id": "s-schedule-1",
+                            "time": "14:00",
+                            "title": "Ceremony",
+                            "text": "Please arrive 20 minutes early."
+                        },
+                        {
+                            "id": "s-schedule-2",
+                            "time": "15:00",
+                            "title": "Drinks and photos",
+                            "text": "In the garden, weather permitting."
+                        },
+                        {
+                            "id": "s-schedule-3",
+                            "time": "18:00",
+                            "title": "Dinner"
+                        },
+                        {
+                            "id": "s-schedule-4",
+                            "time": "20:00",
+                            "title": "Dancing",
+                            "text": "Until late."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-faq",
+                    "type": "faq",
+                    "variant": "centered",
+                    "props": {
+                        "eyebrow": "FAQ",
+                        "heading": "Questions, answered",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-faq-1",
+                            "question": "What should I wear?",
+                            "answer": "Smart and comfortable. Garden shoes recommended."
+                        },
+                        {
+                            "id": "s-faq-2",
+                            "question": "Can I bring a plus one?",
+                            "answer": "We have kept numbers small, so please check your invitation."
+                        },
+                        {
+                            "id": "s-faq-3",
+                            "question": "Is there parking?",
+                            "answer": "Yes, there is free parking at the venue."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-rsvp",
+                    "type": "cta",
+                    "variant": "band",
+                    "props": {
+                        "heading": "Will you join us?",
+                        "text": "Let us know if you can make it.",
+                        "link": {
+                            "label": "RSVP",
+                            "href": "mailto:hello@example.com"
+                        },
+                        "tone": "primary"
+                    }
+                }
+            ]
+        }
+    ],
+    "footer": {
+        "text": "",
+        "social": []
+    }
+}

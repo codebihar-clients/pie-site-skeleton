@@ -1,0 +1,10 @@
+{
+    "name": "Club",
+    "description": "A friendly club for all ages and abilities. New members always welcome.",
+    "type": "community",
+    "type_label": "Community",
+    "subtype": "club",
+    "subtype_label": "Club",
+    "sort": 102,
+    "preview": "preview.jpg"
+}

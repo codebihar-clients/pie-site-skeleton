@@ -1,0 +1,10 @@
+{
+    "name": "Landscaping",
+    "description": "Design, landscaping and maintenance for gardens of every size.",
+    "type": "home",
+    "type_label": "Home Services",
+    "subtype": "landscaping",
+    "subtype_label": "Landscaping",
+    "sort": 84,
+    "preview": "preview.jpg"
+}

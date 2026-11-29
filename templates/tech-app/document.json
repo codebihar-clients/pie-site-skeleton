@@ -1,0 +1,200 @@
+{
+    "schema": 1,
+    "site": {
+        "name": "App landing page",
+        "lang": "en"
+    },
+    "theme": {
+        "colors": {
+            "primary": "#6a3df0",
+            "background": "#f8f6ff",
+            "text": "#160f2b",
+            "surface": "#ffffff"
+        },
+        "fonts": {
+            "heading": "outfit",
+            "body": "outfit"
+        },
+        "radius": "lg"
+    },
+    "nav": {
+        "links": [
+            {
+                "label": "Features",
+                "href": "#s-features"
+            },
+            {
+                "label": "How it works",
+                "href": "#s-how"
+            },
+            {
+                "label": "Pricing",
+                "href": "#s-pricing"
+            },
+            {
+                "label": "FAQ",
+                "href": "#s-faq"
+            }
+        ]
+    },
+    "pages": [
+        {
+            "id": "p-home",
+            "slug": "/",
+            "title": "Home",
+            "seo": {
+                "description": ""
+            },
+            "sections": [
+                {
+                    "id": "s-hero",
+                    "type": "hero",
+                    "variant": "centered",
+                    "props": {
+                        "eyebrow": "Now on iOS and Android",
+                        "heading": "The simplest way to stay on top of your day",
+                        "text": "Plan, track and finish what matters, all from one beautifully simple app.",
+                        "primary": {
+                            "label": "Download the app",
+                            "href": "#s-cta"
+                        },
+                        "secondary": {
+                            "label": "See features",
+                            "href": "#s-features"
+                        },
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-features",
+                    "type": "features",
+                    "variant": "grid",
+                    "props": {
+                        "eyebrow": "Features",
+                        "heading": "Everything you need, nothing you do not",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-features-1",
+                            "title": "Plan in seconds",
+                            "text": "Add tasks with natural language and smart suggestions."
+                        },
+                        {
+                            "id": "s-features-2",
+                            "title": "Stay in sync",
+                            "text": "Your lists on every device, always up to date."
+                        },
+                        {
+                            "id": "s-features-3",
+                            "title": "Focus mode",
+                            "text": "Hide everything except what you are doing now."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-how",
+                    "type": "steps",
+                    "variant": "row",
+                    "props": {
+                        "eyebrow": "How it works",
+                        "heading": "Up and running in minutes",
+                        "tone": "default"
+                    },
+                    "items": [
+                        {
+                            "id": "s-how-1",
+                            "title": "Sign up",
+                            "text": "Create an account in under a minute."
+                        },
+                        {
+                            "id": "s-how-2",
+                            "title": "Set up",
+                            "text": "Connect your tools and invite your team."
+                        },
+                        {
+                            "id": "s-how-3",
+                            "title": "Get going",
+                            "text": "Start seeing results from day one."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-pricing",
+                    "type": "pricelist",
+                    "variant": "cards",
+                    "props": {
+                        "eyebrow": "Pricing",
+                        "heading": "Simple pricing",
+                        "text": "Start free and upgrade when you are ready.",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-pricing-1",
+                            "name": "Free",
+                            "description": "The essentials, forever free",
+                            "price": "Free"
+                        },
+                        {
+                            "id": "s-pricing-2",
+                            "name": "Pro",
+                            "description": "Everything, for individuals",
+                            "price": "4 / month"
+                        }
+                    ]
+                },
+                {
+                    "id": "s-faq",
+                    "type": "faq",
+                    "variant": "centered",
+                    "props": {
+                        "eyebrow": "FAQ",
+                        "heading": "Questions, answered",
+                        "tone": "default"
+                    },
+                    "items": [
+                        {
+                            "id": "s-faq-1",
+                            "question": "Is there a free trial?",
+                            "answer": "Yes. Try everything free, no card required."
+                        },
+                        {
+                            "id": "s-faq-2",
+                            "question": "Can I cancel any time?",
+                            "answer": "Yes. Cancel from your account in a couple of clicks."
+                        },
+                        {
+                            "id": "s-faq-3",
+                            "question": "Who owns my data?",
+                            "answer": "You do. Export or delete it from your account at any time."
+                        },
+                        {
+                            "id": "s-faq-4",
+                            "question": "Do you offer support?",
+                            "answer": "Yes. Our team answers questions by email, usually within one working day."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-cta",
+                    "type": "cta",
+                    "variant": "band",
+                    "props": {
+                        "heading": "Ready to get started?",
+                        "text": "It only takes a minute.",
+                        "link": {
+                            "label": "Download the app",
+                            "href": "mailto:hello@example.com"
+                        },
+                        "tone": "primary"
+                    }
+                }
+            ]
+        }
+    ],
+    "footer": {
+        "text": "",
+        "social": []
+    }
+}

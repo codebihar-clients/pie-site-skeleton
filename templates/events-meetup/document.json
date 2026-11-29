@@ -1,0 +1,155 @@
+{
+    "schema": 1,
+    "site": {
+        "name": "Meetup",
+        "lang": "en"
+    },
+    "theme": {
+        "colors": {
+            "primary": "#6a3df0",
+            "background": "#f8f6ff",
+            "text": "#160f2b",
+            "surface": "#ffffff"
+        },
+        "fonts": {
+            "heading": "outfit",
+            "body": "outfit"
+        },
+        "radius": "lg"
+    },
+    "nav": {
+        "links": [
+            {
+                "label": "About",
+                "href": "#s-story"
+            },
+            {
+                "label": "Schedule",
+                "href": "#s-schedule"
+            },
+            {
+                "label": "Questions",
+                "href": "#s-faq"
+            }
+        ]
+    },
+    "pages": [
+        {
+            "id": "p-home",
+            "slug": "/",
+            "title": "Home",
+            "seo": {
+                "description": ""
+            },
+            "sections": [
+                {
+                    "id": "s-hero",
+                    "type": "hero",
+                    "variant": "centered",
+                    "props": {
+                        "eyebrow": "Community meetup",
+                        "heading": "Meet people who love what you love",
+                        "text": "A friendly monthly meetup with short talks, snacks and good conversation.",
+                        "primary": {
+                            "label": "Save your spot",
+                            "href": "#s-rsvp"
+                        },
+                        "secondary": {
+                            "label": "Schedule",
+                            "href": "#s-schedule"
+                        },
+                        "note": "Every first Thursday  ·  Venue, city",
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-story",
+                    "type": "text",
+                    "variant": "center",
+                    "props": {
+                        "eyebrow": "About",
+                        "heading": "What to expect",
+                        "body": "Each month we have two short talks, then plenty of time to chat. Newcomers are always welcome.\n\nWant to give a talk? We would love to hear from you.",
+                        "tone": "alt"
+                    }
+                },
+                {
+                    "id": "s-schedule",
+                    "type": "schedule",
+                    "variant": "list",
+                    "props": {
+                        "eyebrow": "Schedule",
+                        "heading": "The day",
+                        "date": "Every first Thursday",
+                        "location": "Venue, city",
+                        "tone": "default"
+                    },
+                    "items": [
+                        {
+                            "id": "s-schedule-1",
+                            "time": "18:30",
+                            "title": "Doors open",
+                            "text": "Snacks and drinks."
+                        },
+                        {
+                            "id": "s-schedule-2",
+                            "time": "19:00",
+                            "title": "Talks",
+                            "text": "Two short talks from the community."
+                        },
+                        {
+                            "id": "s-schedule-3",
+                            "time": "20:00",
+                            "title": "Social"
+                        }
+                    ]
+                },
+                {
+                    "id": "s-faq",
+                    "type": "faq",
+                    "variant": "centered",
+                    "props": {
+                        "eyebrow": "FAQ",
+                        "heading": "Questions, answered",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-faq-1",
+                            "question": "Is it free?",
+                            "answer": "Yes, always free to attend."
+                        },
+                        {
+                            "id": "s-faq-2",
+                            "question": "Do I need experience?",
+                            "answer": "Not at all. Beginners are very welcome."
+                        },
+                        {
+                            "id": "s-faq-3",
+                            "question": "Can I give a talk?",
+                            "answer": "Please do. Get in touch with your idea."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-rsvp",
+                    "type": "cta",
+                    "variant": "band",
+                    "props": {
+                        "heading": "Will you join us?",
+                        "text": "Let us know if you can make it.",
+                        "link": {
+                            "label": "Save your spot",
+                            "href": "mailto:hello@example.com"
+                        },
+                        "tone": "primary"
+                    }
+                }
+            ]
+        }
+    ],
+    "footer": {
+        "text": "",
+        "social": []
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "name": "Spa",
+    "description": "Massages, facials and body treatments in a quiet space designed for rest.",
+    "type": "health",
+    "type_label": "Health & Wellness",
+    "subtype": "spa",
+    "subtype_label": "Spa",
+    "sort": 24,
+    "preview": "preview.jpg"
+}

@@ -1,0 +1,10 @@
+{
+    "name": "Accounting",
+    "description": "Bookkeeping, tax and advice for small businesses and individuals, done properly and on time.",
+    "type": "business",
+    "type_label": "Business",
+    "subtype": "accounting",
+    "subtype_label": "Accounting",
+    "sort": 2,
+    "preview": "preview.jpg"
+}

@@ -1,0 +1,10 @@
+{
+    "name": "Nonprofit",
+    "description": "We work with communities to create lasting change. Find out how you can get involved.",
+    "type": "community",
+    "type_label": "Community",
+    "subtype": "nonprofit",
+    "subtype_label": "Nonprofit",
+    "sort": 103,
+    "preview": "preview.jpg"
+}

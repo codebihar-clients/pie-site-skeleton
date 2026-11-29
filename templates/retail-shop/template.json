@@ -1,0 +1,10 @@
+{
+    "name": "Local shop",
+    "description": "Quality everyday goods, friendly service and fair prices.",
+    "type": "retail",
+    "type_label": "Retail",
+    "subtype": "shop",
+    "subtype_label": "Local shop",
+    "sort": 93,
+    "preview": "preview.jpg"
+}

@@ -1,0 +1,10 @@
+{
+    "name": "Hotel",
+    "description": "Thoughtfully designed rooms, a great breakfast and a warm welcome.",
+    "type": "stays",
+    "type_label": "Travel & Stays",
+    "subtype": "hotel",
+    "subtype_label": "Hotel",
+    "sort": 110,
+    "preview": "preview.jpg"
+}

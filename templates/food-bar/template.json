@@ -1,0 +1,10 @@
+{
+    "name": "Bar",
+    "description": "Classic cocktails, natural wines and small plates in a low-lit room made for conversation.",
+    "type": "food",
+    "type_label": "Food & Drink",
+    "subtype": "bar",
+    "subtype_label": "Bar",
+    "sort": 13,
+    "preview": "preview.jpg"
+}

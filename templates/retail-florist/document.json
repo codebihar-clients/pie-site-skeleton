@@ -1,0 +1,151 @@
+{
+    "schema": 1,
+    "site": {
+        "name": "Florist",
+        "lang": "en"
+    },
+    "theme": {
+        "colors": {
+            "primary": "#a9655c",
+            "background": "#fbf7f4",
+            "text": "#3a2a27",
+            "surface": "#ffffff"
+        },
+        "fonts": {
+            "heading": "cormorant",
+            "body": "outfit"
+        },
+        "radius": "lg"
+    },
+    "nav": {
+        "links": [
+            {
+                "label": "In store",
+                "href": "#s-collections"
+            },
+            {
+                "label": "About",
+                "href": "#s-about"
+            },
+            {
+                "label": "Visit",
+                "href": "#s-hours"
+            }
+        ],
+        "cta": {
+            "label": "Order flowers",
+            "href": "#s-contact"
+        }
+    },
+    "pages": [
+        {
+            "id": "p-home",
+            "slug": "/",
+            "title": "Home",
+            "seo": {
+                "description": ""
+            },
+            "sections": [
+                {
+                    "id": "s-hero",
+                    "type": "hero",
+                    "variant": "split",
+                    "props": {
+                        "eyebrow": "Florist",
+                        "heading": "Flowers for every moment",
+                        "text": "Seasonal bouquets, wedding flowers and same-day local delivery.",
+                        "primary": {
+                            "label": "Order flowers",
+                            "href": "#s-contact"
+                        },
+                        "secondary": {
+                            "label": "Our story",
+                            "href": "#s-about"
+                        },
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-collections",
+                    "type": "features",
+                    "variant": "grid",
+                    "props": {
+                        "eyebrow": "In store",
+                        "heading": "What you will find",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-collections-1",
+                            "title": "Bouquets",
+                            "text": "Seasonal, hand-tied and ready to give."
+                        },
+                        {
+                            "id": "s-collections-2",
+                            "title": "Weddings",
+                            "text": "Flowers designed around your day."
+                        },
+                        {
+                            "id": "s-collections-3",
+                            "title": "Subscriptions",
+                            "text": "Fresh flowers delivered every week or month."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-about",
+                    "type": "text",
+                    "variant": "image-left",
+                    "props": {
+                        "eyebrow": "About",
+                        "heading": "Our flowers",
+                        "body": "We buy fresh from growers several times a week and choose what is at its best.\n\nOrder by midday for same-day local delivery.",
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-hours",
+                    "type": "hours",
+                    "variant": "card",
+                    "props": {
+                        "eyebrow": "Visit",
+                        "heading": "Opening hours",
+                        "text": "Come and say hello.",
+                        "tone": "inverse"
+                    },
+                    "items": [
+                        {
+                            "id": "s-hours-1",
+                            "days": "Monday to Saturday",
+                            "time": "10:00 to 18:00"
+                        },
+                        {
+                            "id": "s-hours-2",
+                            "days": "Sunday",
+                            "time": "11:00 to 16:00"
+                        }
+                    ]
+                },
+                {
+                    "id": "s-contact",
+                    "type": "contact",
+                    "variant": "split",
+                    "props": {
+                        "eyebrow": "Contact",
+                        "heading": "Find us",
+                        "text": "We would love to hear from you.",
+                        "email": "hello@example.com",
+                        "phone": "+1 555 0100",
+                        "address": "12 Example Street\nYour town",
+                        "hours": "Monday to Saturday: 10:00 to 18:00\nSunday: 11:00 to 16:00",
+                        "tone": "alt"
+                    }
+                }
+            ]
+        }
+    ],
+    "footer": {
+        "text": "",
+        "social": []
+    }
+}

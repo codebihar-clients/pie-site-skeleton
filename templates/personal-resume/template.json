@@ -1,0 +1,10 @@
+{
+    "name": "Resume / CV",
+    "description": "Product designer with a background in engineering. Open to new opportunities.",
+    "type": "personal",
+    "type_label": "Personal",
+    "subtype": "resume",
+    "subtype_label": "Resume / CV",
+    "sort": 50,
+    "preview": "preview.jpg"
+}

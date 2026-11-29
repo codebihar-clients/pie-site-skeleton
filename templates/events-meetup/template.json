@@ -1,0 +1,10 @@
+{
+    "name": "Meetup",
+    "description": "A friendly monthly meetup with short talks, snacks and good conversation.",
+    "type": "events",
+    "type_label": "Events",
+    "subtype": "meetup",
+    "subtype_label": "Meetup",
+    "sort": 62,
+    "preview": "preview.jpg"
+}

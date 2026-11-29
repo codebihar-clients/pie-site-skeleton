@@ -9,4 +9,4 @@ This is a Pie.host website: a normal Laravel app whose pages come from your site
 
 To run it locally: `composer install`, `cp .env.example .env`, `php artisan key:generate`, put a site document at `storage/app/site-document.json`, then `php artisan serve`.
 
-`templates/` holds the starter documents Pie.host offers when a site is created.
+`templates/` holds the starter documents Pie.host offers when a site is created. They are generated: edit `tools/catalog.py` / `tools/catalog_more.py`, run `python3 tools/generate_templates.py`, then refresh previews.

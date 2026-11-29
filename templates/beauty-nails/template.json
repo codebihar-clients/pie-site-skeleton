@@ -1,0 +1,10 @@
+{
+    "name": "Nail studio",
+    "description": "Manicures, pedicures and nail art in a clean, calm studio.",
+    "type": "beauty",
+    "type_label": "Beauty",
+    "subtype": "nails",
+    "subtype_label": "Nail studio",
+    "sort": 32,
+    "preview": "preview.jpg"
+}

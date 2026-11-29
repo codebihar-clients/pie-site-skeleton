@@ -1,0 +1,10 @@
+{
+    "name": "Consulting",
+    "description": "We help leadership teams find focus, fix what slows them down and grow with confidence.",
+    "type": "business",
+    "type_label": "Business",
+    "subtype": "consulting",
+    "subtype_label": "Consulting",
+    "sort": 1,
+    "preview": "preview.jpg"
+}

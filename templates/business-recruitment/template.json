@@ -1,0 +1,10 @@
+{
+    "name": "Recruitment",
+    "description": "We match growing companies with talented people, and help candidates find work they love.",
+    "type": "business",
+    "type_label": "Business",
+    "subtype": "recruitment",
+    "subtype_label": "Recruitment",
+    "sort": 5,
+    "preview": "preview.jpg"
+}

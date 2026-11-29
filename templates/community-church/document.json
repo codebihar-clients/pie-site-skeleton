@@ -1,0 +1,177 @@
+{
+    "schema": 1,
+    "site": {
+        "name": "Church",
+        "lang": "en"
+    },
+    "theme": {
+        "colors": {
+            "primary": "#14397d",
+            "background": "#f7f6f2",
+            "text": "#101827",
+            "surface": "#ffffff"
+        },
+        "fonts": {
+            "heading": "dm-serif",
+            "body": "inter"
+        },
+        "radius": "sm"
+    },
+    "nav": {
+        "links": [
+            {
+                "label": "What we do",
+                "href": "#s-work"
+            },
+            {
+                "label": "About",
+                "href": "#s-about"
+            },
+            {
+                "label": "Get involved",
+                "href": "#s-involved"
+            },
+            {
+                "label": "Contact",
+                "href": "#s-contact"
+            }
+        ],
+        "cta": {
+            "label": "Plan your visit",
+            "href": "#s-contact"
+        }
+    },
+    "pages": [
+        {
+            "id": "p-home",
+            "slug": "/",
+            "title": "Home",
+            "seo": {
+                "description": ""
+            },
+            "sections": [
+                {
+                    "id": "s-hero",
+                    "type": "hero",
+                    "variant": "split",
+                    "props": {
+                        "eyebrow": "Church",
+                        "heading": "Everyone is welcome here",
+                        "text": "Join us for Sunday services, groups during the week and a community that cares.",
+                        "primary": {
+                            "label": "Plan your visit",
+                            "href": "#s-cta"
+                        },
+                        "secondary": {
+                            "label": "What we do",
+                            "href": "#s-work"
+                        },
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-work",
+                    "type": "features",
+                    "variant": "grid",
+                    "props": {
+                        "eyebrow": "What we do",
+                        "heading": "How we help",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-work-1",
+                            "title": "Sunday services",
+                            "text": "Worship, music and teaching for all ages."
+                        },
+                        {
+                            "id": "s-work-2",
+                            "title": "Groups",
+                            "text": "Small groups that meet through the week."
+                        },
+                        {
+                            "id": "s-work-3",
+                            "title": "Children and youth",
+                            "text": "Safe, fun groups for young people."
+                        },
+                        {
+                            "id": "s-work-4",
+                            "title": "Community support",
+                            "text": "Helping our neighbours in practical ways."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-about",
+                    "type": "text",
+                    "variant": "image",
+                    "props": {
+                        "eyebrow": "About",
+                        "heading": "Who we are",
+                        "body": "We are a friendly church family in the heart of the community. Whatever your story, you are welcome.\n\nNot sure what to expect? We would love to answer your questions.",
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-involved",
+                    "type": "steps",
+                    "variant": "row",
+                    "props": {
+                        "eyebrow": "Get involved",
+                        "heading": "Ways to help",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-involved-1",
+                            "title": "Volunteer",
+                            "text": "Give a few hours and make a real difference."
+                        },
+                        {
+                            "id": "s-involved-2",
+                            "title": "Donate",
+                            "text": "Every gift, large or small, keeps our work going."
+                        },
+                        {
+                            "id": "s-involved-3",
+                            "title": "Spread the word",
+                            "text": "Tell friends and follow along."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-cta",
+                    "type": "cta",
+                    "variant": "band",
+                    "props": {
+                        "heading": "Be part of it",
+                        "text": "Join us and help make a difference.",
+                        "link": {
+                            "label": "Plan your visit",
+                            "href": "#s-contact"
+                        },
+                        "tone": "primary"
+                    }
+                },
+                {
+                    "id": "s-contact",
+                    "type": "contact",
+                    "variant": "simple",
+                    "props": {
+                        "eyebrow": "Contact",
+                        "heading": "Get in touch",
+                        "text": "We would love to hear from you.",
+                        "email": "hello@example.com",
+                        "phone": "+1 555 0100",
+                        "address": "12 Example Street\nYour town",
+                        "tone": "alt"
+                    }
+                }
+            ]
+        }
+    ],
+    "footer": {
+        "text": "",
+        "social": []
+    }
+}

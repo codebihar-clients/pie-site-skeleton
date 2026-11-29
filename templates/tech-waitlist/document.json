@@ -1,0 +1,171 @@
+{
+    "schema": 1,
+    "site": {
+        "name": "Waitlist",
+        "lang": "en"
+    },
+    "theme": {
+        "colors": {
+            "primary": "#c8501d",
+            "background": "#faf7f2",
+            "text": "#1b1712",
+            "surface": "#ffffff"
+        },
+        "fonts": {
+            "heading": "fraunces",
+            "body": "inter"
+        },
+        "radius": "md"
+    },
+    "nav": {
+        "links": [
+            {
+                "label": "Features",
+                "href": "#s-features"
+            },
+            {
+                "label": "How it works",
+                "href": "#s-how"
+            },
+            {
+                "label": "FAQ",
+                "href": "#s-faq"
+            }
+        ]
+    },
+    "pages": [
+        {
+            "id": "p-home",
+            "slug": "/",
+            "title": "Home",
+            "seo": {
+                "description": ""
+            },
+            "sections": [
+                {
+                    "id": "s-hero",
+                    "type": "hero",
+                    "variant": "centered",
+                    "props": {
+                        "eyebrow": "Coming soon",
+                        "heading": "Something new is on the way",
+                        "text": "Join the waitlist to get early access and be the first to know when we launch.",
+                        "primary": {
+                            "label": "Join the waitlist",
+                            "href": "#s-cta"
+                        },
+                        "secondary": {
+                            "label": "See features",
+                            "href": "#s-features"
+                        },
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-features",
+                    "type": "features",
+                    "variant": "grid",
+                    "props": {
+                        "eyebrow": "Features",
+                        "heading": "Everything you need, nothing you do not",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-features-1",
+                            "title": "Early access",
+                            "text": "Be among the first to try it."
+                        },
+                        {
+                            "id": "s-features-2",
+                            "title": "Founding pricing",
+                            "text": "A special price for early members."
+                        },
+                        {
+                            "id": "s-features-3",
+                            "title": "Shape the product",
+                            "text": "Your feedback guides what we build."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-how",
+                    "type": "steps",
+                    "variant": "row",
+                    "props": {
+                        "eyebrow": "How it works",
+                        "heading": "Up and running in minutes",
+                        "tone": "default"
+                    },
+                    "items": [
+                        {
+                            "id": "s-how-1",
+                            "title": "Sign up",
+                            "text": "Create an account in under a minute."
+                        },
+                        {
+                            "id": "s-how-2",
+                            "title": "Set up",
+                            "text": "Connect your tools and invite your team."
+                        },
+                        {
+                            "id": "s-how-3",
+                            "title": "Get going",
+                            "text": "Start seeing results from day one."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-faq",
+                    "type": "faq",
+                    "variant": "centered",
+                    "props": {
+                        "eyebrow": "FAQ",
+                        "heading": "Questions, answered",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-faq-1",
+                            "question": "Is there a free trial?",
+                            "answer": "Yes. Try everything free, no card required."
+                        },
+                        {
+                            "id": "s-faq-2",
+                            "question": "Can I cancel any time?",
+                            "answer": "Yes. Cancel from your account in a couple of clicks."
+                        },
+                        {
+                            "id": "s-faq-3",
+                            "question": "Who owns my data?",
+                            "answer": "You do. Export or delete it from your account at any time."
+                        },
+                        {
+                            "id": "s-faq-4",
+                            "question": "Do you offer support?",
+                            "answer": "Yes. Our team answers questions by email, usually within one working day."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-cta",
+                    "type": "cta",
+                    "variant": "band",
+                    "props": {
+                        "heading": "Ready to get started?",
+                        "text": "It only takes a minute.",
+                        "link": {
+                            "label": "Join the waitlist",
+                            "href": "mailto:hello@example.com"
+                        },
+                        "tone": "primary"
+                    }
+                }
+            ]
+        }
+    ],
+    "footer": {
+        "text": "",
+        "social": []
+    }
+}

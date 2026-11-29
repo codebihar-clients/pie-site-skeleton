@@ -1,0 +1,10 @@
+{
+    "name": "Law firm",
+    "description": "We help people and businesses through contracts, disputes and life's big moments, clearly and calmly.",
+    "type": "business",
+    "type_label": "Business",
+    "subtype": "law",
+    "subtype_label": "Law firm",
+    "sort": 3,
+    "preview": "preview.jpg"
+}

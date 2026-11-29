@@ -1,0 +1,214 @@
+{
+    "schema": 1,
+    "site": {
+        "name": "Tour operator",
+        "lang": "en"
+    },
+    "theme": {
+        "colors": {
+            "primary": "#0b72c4",
+            "background": "#f5fbff",
+            "text": "#0b1b2b",
+            "surface": "#ffffff"
+        },
+        "fonts": {
+            "heading": "plus-jakarta",
+            "body": "plus-jakarta"
+        },
+        "radius": "lg"
+    },
+    "nav": {
+        "links": [
+            {
+                "label": "About",
+                "href": "#s-about"
+            },
+            {
+                "label": "Tours",
+                "href": "#s-rooms"
+            },
+            {
+                "label": "Gallery",
+                "href": "#s-gallery"
+            },
+            {
+                "label": "Contact",
+                "href": "#s-contact"
+            }
+        ],
+        "cta": {
+            "label": "Book a tour",
+            "href": "#s-contact"
+        }
+    },
+    "pages": [
+        {
+            "id": "p-home",
+            "slug": "/",
+            "title": "Home",
+            "seo": {
+                "description": ""
+            },
+            "sections": [
+                {
+                    "id": "s-hero",
+                    "type": "hero",
+                    "variant": "cover",
+                    "props": {
+                        "eyebrow": "Guided tours",
+                        "heading": "See more, with people who know the way",
+                        "text": "Small group and private tours led by local guides.",
+                        "primary": {
+                            "label": "Book a tour",
+                            "href": "#s-contact"
+                        },
+                        "secondary": {
+                            "label": "Learn more",
+                            "href": "#s-about"
+                        },
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-about",
+                    "type": "text",
+                    "variant": "image",
+                    "props": {
+                        "eyebrow": "Welcome",
+                        "heading": "Why travel with us",
+                        "body": "Our guides live here and love sharing it. Groups are small, so you can ask questions and see more.\n\nTours run in most weather, so bring good shoes and curiosity.",
+                        "tone": "alt"
+                    }
+                },
+                {
+                    "id": "s-features",
+                    "type": "features",
+                    "variant": "grid",
+                    "props": {
+                        "eyebrow": "Highlights",
+                        "heading": "What to expect",
+                        "tone": "default"
+                    },
+                    "items": [
+                        {
+                            "id": "s-features-1",
+                            "title": "Walking tours",
+                            "text": "History and stories, on foot."
+                        },
+                        {
+                            "id": "s-features-2",
+                            "title": "Day trips",
+                            "text": "The best of the region in a day."
+                        },
+                        {
+                            "id": "s-features-3",
+                            "title": "Private tours",
+                            "text": "Plan your own route with a guide."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-rooms",
+                    "type": "pricelist",
+                    "variant": "cards",
+                    "props": {
+                        "eyebrow": "Tours",
+                        "heading": "Tours and rates",
+                        "note": "Rates vary by season. Contact us for exact prices.",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-rooms-1",
+                            "name": "City walking tour",
+                            "description": "Three hours",
+                            "price": "35"
+                        },
+                        {
+                            "id": "s-rooms-2",
+                            "name": "Full day trip",
+                            "description": "Lunch included",
+                            "price": "95"
+                        },
+                        {
+                            "id": "s-rooms-3",
+                            "name": "Private tour",
+                            "description": "Up to six people",
+                            "price": "From 240"
+                        }
+                    ]
+                },
+                {
+                    "id": "s-gallery",
+                    "type": "gallery",
+                    "variant": "wide",
+                    "props": {
+                        "eyebrow": "Gallery",
+                        "heading": "Take a look",
+                        "tone": "default"
+                    },
+                    "items": []
+                },
+                {
+                    "id": "s-faq",
+                    "type": "faq",
+                    "variant": "split",
+                    "props": {
+                        "eyebrow": "FAQ",
+                        "heading": "Questions, answered",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-faq-1",
+                            "question": "What time is check-in?",
+                            "answer": "Check-in is from 15:00 and check-out is by 11:00. Ask us about early arrival."
+                        },
+                        {
+                            "id": "s-faq-2",
+                            "question": "Is breakfast included?",
+                            "answer": "Breakfast is available every morning. Let us know about dietary needs when you book."
+                        },
+                        {
+                            "id": "s-faq-3",
+                            "question": "Can I cancel?",
+                            "answer": "Please contact us and we will explain the cancellation terms for your booking."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-cta",
+                    "type": "cta",
+                    "variant": "band",
+                    "props": {
+                        "heading": "Ready to plan your stay?",
+                        "text": "Get in touch and we will help with everything.",
+                        "link": {
+                            "label": "Book a tour",
+                            "href": "#s-contact"
+                        },
+                        "tone": "inverse"
+                    }
+                },
+                {
+                    "id": "s-contact",
+                    "type": "contact",
+                    "variant": "split",
+                    "props": {
+                        "eyebrow": "Contact",
+                        "heading": "Get in touch",
+                        "text": "We would love to hear from you.",
+                        "email": "hello@example.com",
+                        "phone": "+1 555 0100",
+                        "address": "12 Example Street\nYour town",
+                        "tone": "alt"
+                    }
+                }
+            ]
+        }
+    ],
+    "footer": {
+        "text": "",
+        "social": []
+    }
+}

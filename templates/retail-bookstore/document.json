@@ -1,0 +1,151 @@
+{
+    "schema": 1,
+    "site": {
+        "name": "Bookstore",
+        "lang": "en"
+    },
+    "theme": {
+        "colors": {
+            "primary": "#9a5f33",
+            "background": "#f6f0e6",
+            "text": "#2b2118",
+            "surface": "#fffaf2"
+        },
+        "fonts": {
+            "heading": "dm-serif",
+            "body": "dm-sans"
+        },
+        "radius": "md"
+    },
+    "nav": {
+        "links": [
+            {
+                "label": "In store",
+                "href": "#s-collections"
+            },
+            {
+                "label": "About",
+                "href": "#s-about"
+            },
+            {
+                "label": "Visit",
+                "href": "#s-hours"
+            }
+        ],
+        "cta": {
+            "label": "Visit us",
+            "href": "#s-contact"
+        }
+    },
+    "pages": [
+        {
+            "id": "p-home",
+            "slug": "/",
+            "title": "Home",
+            "seo": {
+                "description": ""
+            },
+            "sections": [
+                {
+                    "id": "s-hero",
+                    "type": "hero",
+                    "variant": "split",
+                    "props": {
+                        "eyebrow": "Independent bookshop",
+                        "heading": "Find your next favourite book",
+                        "text": "New fiction, non-fiction and children's books, chosen by people who love to read.",
+                        "primary": {
+                            "label": "Visit us",
+                            "href": "#s-contact"
+                        },
+                        "secondary": {
+                            "label": "Our story",
+                            "href": "#s-about"
+                        },
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-collections",
+                    "type": "features",
+                    "variant": "grid",
+                    "props": {
+                        "eyebrow": "In store",
+                        "heading": "What you will find",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-collections-1",
+                            "title": "Staff picks",
+                            "text": "Books we cannot stop recommending."
+                        },
+                        {
+                            "id": "s-collections-2",
+                            "title": "Children's corner",
+                            "text": "Stories for every age."
+                        },
+                        {
+                            "id": "s-collections-3",
+                            "title": "Events",
+                            "text": "Author talks, readings and book clubs."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-about",
+                    "type": "text",
+                    "variant": "image-left",
+                    "props": {
+                        "eyebrow": "About",
+                        "heading": "About the shop",
+                        "body": "We are a small shop with a big love of books. Ask us for a recommendation, it is our favourite question.\n\nCannot find something? We can order almost any book in a couple of days.",
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-hours",
+                    "type": "hours",
+                    "variant": "card",
+                    "props": {
+                        "eyebrow": "Visit",
+                        "heading": "Opening hours",
+                        "text": "Come and say hello.",
+                        "tone": "inverse"
+                    },
+                    "items": [
+                        {
+                            "id": "s-hours-1",
+                            "days": "Monday to Saturday",
+                            "time": "10:00 to 18:00"
+                        },
+                        {
+                            "id": "s-hours-2",
+                            "days": "Sunday",
+                            "time": "11:00 to 16:00"
+                        }
+                    ]
+                },
+                {
+                    "id": "s-contact",
+                    "type": "contact",
+                    "variant": "split",
+                    "props": {
+                        "eyebrow": "Contact",
+                        "heading": "Find us",
+                        "text": "We would love to hear from you.",
+                        "email": "hello@example.com",
+                        "phone": "+1 555 0100",
+                        "address": "12 Example Street\nYour town",
+                        "hours": "Monday to Saturday: 10:00 to 18:00\nSunday: 11:00 to 16:00",
+                        "tone": "alt"
+                    }
+                }
+            ]
+        }
+    ],
+    "footer": {
+        "text": "",
+        "social": []
+    }
+}

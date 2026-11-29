@@ -1,0 +1,10 @@
+{
+    "name": "Hair salon",
+    "description": "Cuts, colour and styling by a team that listens first.",
+    "type": "beauty",
+    "type_label": "Beauty",
+    "subtype": "salon",
+    "subtype_label": "Hair salon",
+    "sort": 30,
+    "preview": "preview.jpg"
+}

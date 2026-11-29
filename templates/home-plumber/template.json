@@ -1,0 +1,10 @@
+{
+    "name": "Plumber",
+    "description": "Repairs, installations and emergency call-outs from a local plumber you can trust.",
+    "type": "home",
+    "type_label": "Home Services",
+    "subtype": "plumber",
+    "subtype_label": "Plumber",
+    "sort": 80,
+    "preview": "preview.jpg"
+}

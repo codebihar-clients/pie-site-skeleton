@@ -1,0 +1,200 @@
+{
+    "schema": 1,
+    "site": {
+        "name": "Accounting",
+        "lang": "en"
+    },
+    "theme": {
+        "colors": {
+            "primary": "#14397d",
+            "background": "#f7f6f2",
+            "text": "#101827",
+            "surface": "#ffffff"
+        },
+        "fonts": {
+            "heading": "dm-serif",
+            "body": "inter"
+        },
+        "radius": "sm"
+    },
+    "nav": {
+        "links": [
+            {
+                "label": "Services",
+                "href": "#s-services"
+            },
+            {
+                "label": "About",
+                "href": "#s-about"
+            },
+            {
+                "label": "Contact",
+                "href": "#s-contact"
+            }
+        ],
+        "cta": {
+            "label": "Book a free call",
+            "href": "#s-contact"
+        }
+    },
+    "pages": [
+        {
+            "id": "p-home",
+            "slug": "/",
+            "title": "Home",
+            "seo": {
+                "description": ""
+            },
+            "sections": [
+                {
+                    "id": "s-hero",
+                    "type": "hero",
+                    "variant": "split",
+                    "props": {
+                        "eyebrow": "Accountants and advisors",
+                        "heading": "Your numbers, handled with care",
+                        "text": "Bookkeeping, tax and advice for small businesses and individuals, done properly and on time.",
+                        "primary": {
+                            "label": "Book a free call",
+                            "href": "#s-contact"
+                        },
+                        "secondary": {
+                            "label": "Our services",
+                            "href": "#s-services"
+                        },
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-services",
+                    "type": "features",
+                    "variant": "grid",
+                    "props": {
+                        "eyebrow": "Services",
+                        "heading": "What we do",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-services-1",
+                            "title": "Bookkeeping",
+                            "text": "Monthly books kept tidy, reconciled and ready when you need them."
+                        },
+                        {
+                            "id": "s-services-2",
+                            "title": "Tax returns",
+                            "text": "Business and personal returns filed accurately and on time."
+                        },
+                        {
+                            "id": "s-services-3",
+                            "title": "Payroll",
+                            "text": "Pay runs, payslips and filings taken off your plate."
+                        },
+                        {
+                            "id": "s-services-4",
+                            "title": "Advisory",
+                            "text": "Cash flow, budgets and planning for the year ahead."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-about",
+                    "type": "text",
+                    "variant": "image",
+                    "props": {
+                        "eyebrow": "About",
+                        "heading": "A firm that knows you",
+                        "body": "You get one dedicated accountant who knows your business, not a different person every time you call.\n\nWe explain things plainly and tell you early when something needs your attention.",
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-process",
+                    "type": "steps",
+                    "variant": "row",
+                    "props": {
+                        "eyebrow": "How it works",
+                        "heading": "Getting started is easy",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-process-1",
+                            "title": "Talk",
+                            "text": "A short call to understand what you need."
+                        },
+                        {
+                            "id": "s-process-2",
+                            "title": "Plan",
+                            "text": "A clear proposal with scope, timeline and price."
+                        },
+                        {
+                            "id": "s-process-3",
+                            "title": "Deliver",
+                            "text": "We do the work and keep you updated at every step."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-faq",
+                    "type": "faq",
+                    "variant": "split",
+                    "props": {
+                        "eyebrow": "FAQ",
+                        "heading": "Questions, answered",
+                        "tone": "default"
+                    },
+                    "items": [
+                        {
+                            "id": "s-faq-1",
+                            "question": "How do we get started?",
+                            "answer": "Book a short call. We will listen, ask a few questions and follow up with a clear proposal."
+                        },
+                        {
+                            "id": "s-faq-2",
+                            "question": "Do you work with small businesses?",
+                            "answer": "Yes. We work with teams of every size and shape the work to fit your stage and budget."
+                        },
+                        {
+                            "id": "s-faq-3",
+                            "question": "How do you charge?",
+                            "answer": "Most work is quoted as a fixed project price, ongoing support is billed monthly. No surprises."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-cta",
+                    "type": "cta",
+                    "variant": "band",
+                    "props": {
+                        "heading": "Ready when you are",
+                        "text": "Tell us what you need and we will get back to you quickly.",
+                        "link": {
+                            "label": "Book a free call",
+                            "href": "#s-contact"
+                        },
+                        "tone": "inverse"
+                    }
+                },
+                {
+                    "id": "s-contact",
+                    "type": "contact",
+                    "variant": "simple",
+                    "props": {
+                        "eyebrow": "Contact",
+                        "heading": "Get in touch",
+                        "text": "We would love to hear from you.",
+                        "email": "hello@example.com",
+                        "phone": "+1 555 0100",
+                        "address": "12 Example Street\nYour town",
+                        "tone": "alt"
+                    }
+                }
+            ]
+        }
+    ],
+    "footer": {
+        "text": "",
+        "social": []
+    }
+}

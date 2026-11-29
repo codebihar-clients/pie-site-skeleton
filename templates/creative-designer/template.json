@@ -1,0 +1,10 @@
+{
+    "name": "Designer",
+    "description": "I help companies shape brands, websites and products people enjoy using.",
+    "type": "creative",
+    "type_label": "Creative",
+    "subtype": "designer",
+    "subtype_label": "Designer",
+    "sort": 41,
+    "preview": "preview.jpg"
+}

@@ -1,0 +1,10 @@
+{
+    "name": "Party",
+    "description": "Food, music and the people we love most. Join us for a night to remember.",
+    "type": "events",
+    "type_label": "Events",
+    "subtype": "party",
+    "subtype_label": "Party",
+    "sort": 63,
+    "preview": "preview.jpg"
+}

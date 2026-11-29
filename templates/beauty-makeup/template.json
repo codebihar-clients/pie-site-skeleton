@@ -1,0 +1,10 @@
+{
+    "name": "Makeup artist",
+    "description": "Bridal, events and photoshoots. I come to you.",
+    "type": "beauty",
+    "type_label": "Beauty",
+    "subtype": "makeup",
+    "subtype_label": "Makeup artist",
+    "sort": 33,
+    "preview": "preview.jpg"
+}

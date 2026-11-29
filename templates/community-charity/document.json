@@ -1,0 +1,172 @@
+{
+    "schema": 1,
+    "site": {
+        "name": "Charity",
+        "lang": "en"
+    },
+    "theme": {
+        "colors": {
+            "primary": "#2f6b4f",
+            "background": "#f5f3ec",
+            "text": "#172119",
+            "surface": "#fffdf8"
+        },
+        "fonts": {
+            "heading": "fraunces",
+            "body": "dm-sans"
+        },
+        "radius": "lg"
+    },
+    "nav": {
+        "links": [
+            {
+                "label": "What we do",
+                "href": "#s-work"
+            },
+            {
+                "label": "About",
+                "href": "#s-about"
+            },
+            {
+                "label": "Get involved",
+                "href": "#s-involved"
+            },
+            {
+                "label": "Contact",
+                "href": "#s-contact"
+            }
+        ],
+        "cta": {
+            "label": "Donate",
+            "href": "#s-contact"
+        }
+    },
+    "pages": [
+        {
+            "id": "p-home",
+            "slug": "/",
+            "title": "Home",
+            "seo": {
+                "description": ""
+            },
+            "sections": [
+                {
+                    "id": "s-hero",
+                    "type": "hero",
+                    "variant": "split",
+                    "props": {
+                        "eyebrow": "Registered charity",
+                        "heading": "Together, we can change lives",
+                        "text": "We support people and families when they need it most. Your help makes it possible.",
+                        "primary": {
+                            "label": "Donate",
+                            "href": "#s-cta"
+                        },
+                        "secondary": {
+                            "label": "What we do",
+                            "href": "#s-work"
+                        },
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-work",
+                    "type": "features",
+                    "variant": "grid",
+                    "props": {
+                        "eyebrow": "What we do",
+                        "heading": "How we help",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-work-1",
+                            "title": "Support services",
+                            "text": "Practical help and advice for people in need."
+                        },
+                        {
+                            "id": "s-work-2",
+                            "title": "Community programmes",
+                            "text": "Projects that bring people together."
+                        },
+                        {
+                            "id": "s-work-3",
+                            "title": "Campaigns",
+                            "text": "Speaking up for change that lasts."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-about",
+                    "type": "text",
+                    "variant": "image",
+                    "props": {
+                        "eyebrow": "About",
+                        "heading": "Our mission",
+                        "body": "We believe everyone deserves support when life gets hard. We work locally, alongside the people we serve.\n\nEvery donation, however small, goes directly to our work.",
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-involved",
+                    "type": "steps",
+                    "variant": "row",
+                    "props": {
+                        "eyebrow": "Get involved",
+                        "heading": "Ways to help",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-involved-1",
+                            "title": "Volunteer",
+                            "text": "Give a few hours and make a real difference."
+                        },
+                        {
+                            "id": "s-involved-2",
+                            "title": "Donate",
+                            "text": "Every gift, large or small, keeps our work going."
+                        },
+                        {
+                            "id": "s-involved-3",
+                            "title": "Spread the word",
+                            "text": "Tell friends and follow along."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-cta",
+                    "type": "cta",
+                    "variant": "band",
+                    "props": {
+                        "heading": "Be part of it",
+                        "text": "Join us and help make a difference.",
+                        "link": {
+                            "label": "Donate",
+                            "href": "#s-contact"
+                        },
+                        "tone": "primary"
+                    }
+                },
+                {
+                    "id": "s-contact",
+                    "type": "contact",
+                    "variant": "simple",
+                    "props": {
+                        "eyebrow": "Contact",
+                        "heading": "Get in touch",
+                        "text": "We would love to hear from you.",
+                        "email": "hello@example.com",
+                        "phone": "+1 555 0100",
+                        "address": "12 Example Street\nYour town",
+                        "tone": "alt"
+                    }
+                }
+            ]
+        }
+    ],
+    "footer": {
+        "text": "",
+        "social": []
+    }
+}

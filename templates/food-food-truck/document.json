@@ -1,0 +1,217 @@
+{
+    "schema": 1,
+    "site": {
+        "name": "Food truck",
+        "lang": "en"
+    },
+    "theme": {
+        "colors": {
+            "primary": "#f2542d",
+            "background": "#fff8f3",
+            "text": "#1f140f",
+            "surface": "#ffffff"
+        },
+        "fonts": {
+            "heading": "syne",
+            "body": "manrope"
+        },
+        "radius": "lg"
+    },
+    "nav": {
+        "links": [
+            {
+                "label": "Menu",
+                "href": "#s-menu"
+            },
+            {
+                "label": "About",
+                "href": "#s-about"
+            },
+            {
+                "label": "Hours",
+                "href": "#s-hours"
+            },
+            {
+                "label": "Contact",
+                "href": "#s-contact"
+            }
+        ],
+        "cta": {
+            "label": "Book us for an event",
+            "href": "#s-contact"
+        }
+    },
+    "pages": [
+        {
+            "id": "p-home",
+            "slug": "/",
+            "title": "Home",
+            "seo": {
+                "description": ""
+            },
+            "sections": [
+                {
+                    "id": "s-hero",
+                    "type": "hero",
+                    "variant": "cover",
+                    "props": {
+                        "eyebrow": "Street food",
+                        "heading": "Big flavour, straight from the truck",
+                        "text": "Find us at markets, festivals and your next event. Follow along for this week's spots.",
+                        "primary": {
+                            "label": "Book us for an event",
+                            "href": "#s-contact"
+                        },
+                        "secondary": {
+                            "label": "View the menu",
+                            "href": "#s-menu"
+                        },
+                        "note": "Open every day",
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-about",
+                    "type": "text",
+                    "variant": "image-left",
+                    "props": {
+                        "eyebrow": "About",
+                        "heading": "On the road",
+                        "body": "We cook everything fresh to order from a short menu we have perfected over many seasons.\n\nWe pop up at markets and festivals every week, and we cater private events too.",
+                        "tone": "alt"
+                    }
+                },
+                {
+                    "id": "s-menu",
+                    "type": "pricelist",
+                    "variant": "menu",
+                    "props": {
+                        "eyebrow": "Menu",
+                        "heading": "On the menu",
+                        "note": "Please tell us about any allergies when you order.",
+                        "tone": "default"
+                    },
+                    "items": [
+                        {
+                            "id": "s-menu-1",
+                            "name": "Classic",
+                            "description": "Our signature, with house sauce",
+                            "price": "10",
+                            "category": "Menu",
+                            "tag": "Popular"
+                        },
+                        {
+                            "id": "s-menu-2",
+                            "name": "Spicy",
+                            "description": "Chilli, pickles, lime",
+                            "price": "11",
+                            "category": "Menu",
+                            "tag": "Hot"
+                        },
+                        {
+                            "id": "s-menu-3",
+                            "name": "Veggie",
+                            "description": "Grilled halloumi, herbs, slaw",
+                            "price": "10",
+                            "category": "Menu",
+                            "tag": "Vegetarian"
+                        },
+                        {
+                            "id": "s-menu-4",
+                            "name": "Loaded fries",
+                            "description": "Cheese, sauce, spring onion",
+                            "price": "6",
+                            "category": "Menu"
+                        }
+                    ]
+                },
+                {
+                    "id": "s-gallery",
+                    "type": "gallery",
+                    "variant": "mosaic",
+                    "props": {
+                        "eyebrow": "Gallery",
+                        "heading": "A look inside",
+                        "tone": "alt"
+                    },
+                    "items": []
+                },
+                {
+                    "id": "s-hours",
+                    "type": "hours",
+                    "variant": "card",
+                    "props": {
+                        "eyebrow": "Visit",
+                        "heading": "Opening hours",
+                        "text": "Walk-ins welcome. Book ahead for groups and weekends.",
+                        "note": "Hours may change on public holidays.",
+                        "tone": "inverse"
+                    },
+                    "items": [
+                        {
+                            "id": "s-hours-1",
+                            "days": "Monday to Thursday",
+                            "time": "12:00 to 22:00"
+                        },
+                        {
+                            "id": "s-hours-2",
+                            "days": "Friday and Saturday",
+                            "time": "12:00 to 23:00"
+                        },
+                        {
+                            "id": "s-hours-3",
+                            "days": "Sunday",
+                            "time": "12:00 to 21:00"
+                        }
+                    ]
+                },
+                {
+                    "id": "s-faq",
+                    "type": "faq",
+                    "variant": "centered",
+                    "props": {
+                        "eyebrow": "FAQ",
+                        "heading": "Questions, answered",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-faq-1",
+                            "question": "Do you take reservations?",
+                            "answer": "Yes. Call us or use the booking button and we will hold a table for you."
+                        },
+                        {
+                            "id": "s-faq-2",
+                            "question": "Do you cater for dietary needs?",
+                            "answer": "Many dishes are vegetarian, vegan or gluten free, and our team is happy to adapt where we can. Tell us about allergies when you order."
+                        },
+                        {
+                            "id": "s-faq-3",
+                            "question": "Can we book for a group?",
+                            "answer": "We love groups. Get in touch and we will put together something special."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-contact",
+                    "type": "contact",
+                    "variant": "split",
+                    "props": {
+                        "eyebrow": "Contact",
+                        "heading": "Find us",
+                        "text": "We would love to hear from you.",
+                        "email": "hello@example.com",
+                        "phone": "+1 555 0100",
+                        "address": "12 Example Street\nYour town",
+                        "hours": "Monday to Thursday: 12:00 to 22:00\nFriday and Saturday: 12:00 to 23:00\nSunday: 12:00 to 21:00",
+                        "tone": "default"
+                    }
+                }
+            ]
+        }
+    ],
+    "footer": {
+        "text": "",
+        "social": []
+    }
+}

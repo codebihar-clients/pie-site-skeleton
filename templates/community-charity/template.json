@@ -1,0 +1,10 @@
+{
+    "name": "Charity",
+    "description": "We support people and families when they need it most. Your help makes it possible.",
+    "type": "community",
+    "type_label": "Community",
+    "subtype": "charity",
+    "subtype_label": "Charity",
+    "sort": 100,
+    "preview": "preview.jpg"
+}

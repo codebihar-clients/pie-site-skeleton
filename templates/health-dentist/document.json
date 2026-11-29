@@ -1,0 +1,200 @@
+{
+    "schema": 1,
+    "site": {
+        "name": "Dentist",
+        "lang": "en"
+    },
+    "theme": {
+        "colors": {
+            "primary": "#0d7f7a",
+            "background": "#f4f9f9",
+            "text": "#0f2526",
+            "surface": "#ffffff"
+        },
+        "fonts": {
+            "heading": "plus-jakarta",
+            "body": "plus-jakarta"
+        },
+        "radius": "lg"
+    },
+    "nav": {
+        "links": [
+            {
+                "label": "Services",
+                "href": "#s-services"
+            },
+            {
+                "label": "About",
+                "href": "#s-about"
+            },
+            {
+                "label": "Contact",
+                "href": "#s-contact"
+            }
+        ],
+        "cta": {
+            "label": "Book a check-up",
+            "href": "#s-contact"
+        }
+    },
+    "pages": [
+        {
+            "id": "p-home",
+            "slug": "/",
+            "title": "Home",
+            "seo": {
+                "description": ""
+            },
+            "sections": [
+                {
+                    "id": "s-hero",
+                    "type": "hero",
+                    "variant": "split",
+                    "props": {
+                        "eyebrow": "Dental practice",
+                        "heading": "Gentle dentistry for the whole family",
+                        "text": "Check-ups, hygiene and treatment in a calm, modern practice. Nervous patients welcome.",
+                        "primary": {
+                            "label": "Book a check-up",
+                            "href": "#s-contact"
+                        },
+                        "secondary": {
+                            "label": "Our services",
+                            "href": "#s-services"
+                        },
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-services",
+                    "type": "features",
+                    "variant": "grid",
+                    "props": {
+                        "eyebrow": "Services",
+                        "heading": "What we do",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-services-1",
+                            "title": "Check-ups",
+                            "text": "A thorough look at teeth and gums, with clear advice."
+                        },
+                        {
+                            "id": "s-services-2",
+                            "title": "Hygiene",
+                            "text": "Professional cleaning for a healthier, brighter smile."
+                        },
+                        {
+                            "id": "s-services-3",
+                            "title": "Whitening",
+                            "text": "Safe, effective whitening supervised by our dentists."
+                        },
+                        {
+                            "id": "s-services-4",
+                            "title": "Implants and crowns",
+                            "text": "Lasting restorations that look and feel natural."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-about",
+                    "type": "text",
+                    "variant": "image",
+                    "props": {
+                        "eyebrow": "About",
+                        "heading": "A calm practice",
+                        "body": "We know the dentist is not everyone's favourite place. We take our time, explain every step and never rush you.\n\nFamilies are welcome, and we see children from their very first tooth.",
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-process",
+                    "type": "steps",
+                    "variant": "row",
+                    "props": {
+                        "eyebrow": "How it works",
+                        "heading": "Getting started is easy",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-process-1",
+                            "title": "Book",
+                            "text": "Choose a time that suits you."
+                        },
+                        {
+                            "id": "s-process-2",
+                            "title": "Visit",
+                            "text": "Meet your practitioner and talk through your goals."
+                        },
+                        {
+                            "id": "s-process-3",
+                            "title": "Feel better",
+                            "text": "Leave with a clear plan and follow-up support."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-faq",
+                    "type": "faq",
+                    "variant": "split",
+                    "props": {
+                        "eyebrow": "FAQ",
+                        "heading": "Questions, answered",
+                        "tone": "default"
+                    },
+                    "items": [
+                        {
+                            "id": "s-faq-1",
+                            "question": "How do I book?",
+                            "answer": "Use the contact details below or the booking button at the top of the page, and we will confirm a time with you."
+                        },
+                        {
+                            "id": "s-faq-2",
+                            "question": "Where are you based?",
+                            "answer": "Our address is in the contact section. Get in touch if you would like us to come to you."
+                        },
+                        {
+                            "id": "s-faq-3",
+                            "question": "What does it cost?",
+                            "answer": "Prices depend on what you need. Tell us a little about it and we will send a clear quote before anything starts."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-cta",
+                    "type": "cta",
+                    "variant": "band",
+                    "props": {
+                        "heading": "Ready when you are",
+                        "text": "Tell us what you need and we will get back to you quickly.",
+                        "link": {
+                            "label": "Book a check-up",
+                            "href": "#s-contact"
+                        },
+                        "tone": "inverse"
+                    }
+                },
+                {
+                    "id": "s-contact",
+                    "type": "contact",
+                    "variant": "simple",
+                    "props": {
+                        "eyebrow": "Contact",
+                        "heading": "Get in touch",
+                        "text": "We would love to hear from you.",
+                        "email": "hello@example.com",
+                        "phone": "+1 555 0100",
+                        "address": "12 Example Street\nYour town",
+                        "tone": "alt"
+                    }
+                }
+            ]
+        }
+    ],
+    "footer": {
+        "text": "",
+        "social": []
+    }
+}

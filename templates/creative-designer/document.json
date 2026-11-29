@@ -1,0 +1,183 @@
+{
+    "schema": 1,
+    "site": {
+        "name": "Designer",
+        "lang": "en"
+    },
+    "theme": {
+        "colors": {
+            "primary": "#111111",
+            "background": "#ffffff",
+            "text": "#111111",
+            "surface": "#f5f5f2"
+        },
+        "fonts": {
+            "heading": "instrument-serif",
+            "body": "inter"
+        },
+        "radius": "none"
+    },
+    "nav": {
+        "links": [
+            {
+                "label": "Work",
+                "href": "#s-work"
+            },
+            {
+                "label": "Services",
+                "href": "#s-services"
+            },
+            {
+                "label": "About",
+                "href": "#s-about"
+            },
+            {
+                "label": "Contact",
+                "href": "#s-contact"
+            }
+        ],
+        "cta": {
+            "label": "Work with me",
+            "href": "#s-contact"
+        }
+    },
+    "pages": [
+        {
+            "id": "p-home",
+            "slug": "/",
+            "title": "Home",
+            "seo": {
+                "description": ""
+            },
+            "sections": [
+                {
+                    "id": "s-hero",
+                    "type": "hero",
+                    "variant": "minimal",
+                    "props": {
+                        "eyebrow": "Independent designer",
+                        "heading": "Design that is clear, useful and a little bold",
+                        "text": "I help companies shape brands, websites and products people enjoy using.",
+                        "primary": {
+                            "label": "Work with me",
+                            "href": "#s-contact"
+                        },
+                        "secondary": {
+                            "label": "See the work",
+                            "href": "#s-work"
+                        },
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-work",
+                    "type": "gallery",
+                    "variant": "mosaic",
+                    "props": {
+                        "eyebrow": "Work",
+                        "heading": "Selected work",
+                        "tone": "alt"
+                    },
+                    "items": []
+                },
+                {
+                    "id": "s-services",
+                    "type": "features",
+                    "variant": "numbered",
+                    "props": {
+                        "eyebrow": "Services",
+                        "heading": "How I can help",
+                        "tone": "default"
+                    },
+                    "items": [
+                        {
+                            "id": "s-services-1",
+                            "title": "Brand identity",
+                            "text": "Logos, type and systems with room to grow."
+                        },
+                        {
+                            "id": "s-services-2",
+                            "title": "Web design",
+                            "text": "Websites that are easy to use and easy to update."
+                        },
+                        {
+                            "id": "s-services-3",
+                            "title": "Product design",
+                            "text": "Interfaces for apps and software, from idea to launch."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-about",
+                    "type": "text",
+                    "variant": "image",
+                    "props": {
+                        "eyebrow": "About",
+                        "heading": "About",
+                        "body": "I work directly with founders and small teams, so decisions are quick and nothing gets lost in hand-offs.\n\nEvery project starts with understanding the problem before drawing anything.",
+                        "tone": "alt"
+                    }
+                },
+                {
+                    "id": "s-faq",
+                    "type": "faq",
+                    "variant": "split",
+                    "props": {
+                        "eyebrow": "FAQ",
+                        "heading": "Questions, answered",
+                        "tone": "default"
+                    },
+                    "items": [
+                        {
+                            "id": "s-faq-1",
+                            "question": "Are you available for new work?",
+                            "answer": "Yes. Send a short note about your project, dates and budget and I will reply within a couple of days."
+                        },
+                        {
+                            "id": "s-faq-2",
+                            "question": "How does pricing work?",
+                            "answer": "Most projects are quoted up front based on scope. Ask for a quote and I will send one with no obligation."
+                        },
+                        {
+                            "id": "s-faq-3",
+                            "question": "Do you travel?",
+                            "answer": "Often. Tell me where and when and I will let you know."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-cta",
+                    "type": "cta",
+                    "variant": "split",
+                    "props": {
+                        "heading": "Have a project in mind?",
+                        "text": "Tell me about it and I will reply within a couple of days.",
+                        "link": {
+                            "label": "Work with me",
+                            "href": "#s-contact"
+                        },
+                        "tone": "primary"
+                    }
+                },
+                {
+                    "id": "s-contact",
+                    "type": "contact",
+                    "variant": "simple",
+                    "props": {
+                        "eyebrow": "Contact",
+                        "heading": "Get in touch",
+                        "text": "We would love to hear from you.",
+                        "email": "hello@example.com",
+                        "phone": "+1 555 0100",
+                        "address": "12 Example Street\nYour town",
+                        "tone": "alt"
+                    }
+                }
+            ]
+        }
+    ],
+    "footer": {
+        "text": "",
+        "social": []
+    }
+}

@@ -1,0 +1,228 @@
+{
+    "schema": 1,
+    "site": {
+        "name": "Tutor",
+        "lang": "en"
+    },
+    "theme": {
+        "colors": {
+            "primary": "#0b72c4",
+            "background": "#f5fbff",
+            "text": "#0b1b2b",
+            "surface": "#ffffff"
+        },
+        "fonts": {
+            "heading": "plus-jakarta",
+            "body": "plus-jakarta"
+        },
+        "radius": "lg"
+    },
+    "nav": {
+        "links": [
+            {
+                "label": "Services",
+                "href": "#s-services"
+            },
+            {
+                "label": "About",
+                "href": "#s-about"
+            },
+            {
+                "label": "Prices",
+                "href": "#s-prices"
+            },
+            {
+                "label": "Contact",
+                "href": "#s-contact"
+            }
+        ],
+        "cta": {
+            "label": "Book a trial lesson",
+            "href": "#s-contact"
+        }
+    },
+    "pages": [
+        {
+            "id": "p-home",
+            "slug": "/",
+            "title": "Home",
+            "seo": {
+                "description": ""
+            },
+            "sections": [
+                {
+                    "id": "s-hero",
+                    "type": "hero",
+                    "variant": "split",
+                    "props": {
+                        "eyebrow": "Private tutoring",
+                        "heading": "Learning that builds confidence",
+                        "text": "One-to-one tutoring in maths, science and English, online or in person.",
+                        "primary": {
+                            "label": "Book a trial lesson",
+                            "href": "#s-contact"
+                        },
+                        "secondary": {
+                            "label": "Our services",
+                            "href": "#s-services"
+                        },
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-services",
+                    "type": "features",
+                    "variant": "grid",
+                    "props": {
+                        "eyebrow": "Services",
+                        "heading": "What we do",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-services-1",
+                            "title": "Maths",
+                            "text": "From basics to exam preparation."
+                        },
+                        {
+                            "id": "s-services-2",
+                            "title": "Science",
+                            "text": "Biology, chemistry and physics made clear."
+                        },
+                        {
+                            "id": "s-services-3",
+                            "title": "English",
+                            "text": "Reading, writing and exam technique."
+                        },
+                        {
+                            "id": "s-services-4",
+                            "title": "Exam preparation",
+                            "text": "Focused revision and practice papers."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-about",
+                    "type": "text",
+                    "variant": "image",
+                    "props": {
+                        "eyebrow": "About",
+                        "heading": "How I teach",
+                        "body": "Every student learns differently. I start by finding what is getting in the way and build from there.\n\nParents get a short update after every session.",
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-prices",
+                    "type": "pricelist",
+                    "variant": "rows",
+                    "props": {
+                        "eyebrow": "Prices",
+                        "heading": "Simple, clear pricing",
+                        "note": "Prices are a guide. Ask us for a quote.",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-prices-1",
+                            "name": "One-to-one lesson",
+                            "description": "60 minutes",
+                            "price": "40"
+                        },
+                        {
+                            "id": "s-prices-2",
+                            "name": "Block of ten lessons",
+                            "price": "360"
+                        }
+                    ]
+                },
+                {
+                    "id": "s-process",
+                    "type": "steps",
+                    "variant": "row",
+                    "props": {
+                        "eyebrow": "How it works",
+                        "heading": "Getting started is easy",
+                        "tone": "default"
+                    },
+                    "items": [
+                        {
+                            "id": "s-process-1",
+                            "title": "Get in touch",
+                            "text": "Tell us what you want to learn."
+                        },
+                        {
+                            "id": "s-process-2",
+                            "title": "Plan",
+                            "text": "We agree goals and a schedule."
+                        },
+                        {
+                            "id": "s-process-3",
+                            "title": "Learn",
+                            "text": "Regular sessions and feedback as you progress."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-faq",
+                    "type": "faq",
+                    "variant": "split",
+                    "props": {
+                        "eyebrow": "FAQ",
+                        "heading": "Questions, answered",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-faq-1",
+                            "question": "Who are lessons for?",
+                            "answer": "Learners of every age and level. We start by understanding where you are and what you want to achieve."
+                        },
+                        {
+                            "id": "s-faq-2",
+                            "question": "Online or in person?",
+                            "answer": "Both. Choose what works best for you."
+                        },
+                        {
+                            "id": "s-faq-3",
+                            "question": "Is there a trial lesson?",
+                            "answer": "Yes. Book a first session to see if we are a good fit."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-cta",
+                    "type": "cta",
+                    "variant": "band",
+                    "props": {
+                        "heading": "Ready when you are",
+                        "text": "Tell us what you need and we will get back to you quickly.",
+                        "link": {
+                            "label": "Book a trial lesson",
+                            "href": "#s-contact"
+                        },
+                        "tone": "inverse"
+                    }
+                },
+                {
+                    "id": "s-contact",
+                    "type": "contact",
+                    "variant": "simple",
+                    "props": {
+                        "eyebrow": "Contact",
+                        "heading": "Get in touch",
+                        "text": "We would love to hear from you.",
+                        "email": "hello@example.com",
+                        "phone": "+1 555 0100",
+                        "address": "12 Example Street\nYour town",
+                        "tone": "alt"
+                    }
+                }
+            ]
+        }
+    ],
+    "footer": {
+        "text": "",
+        "social": []
+    }
+}

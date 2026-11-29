@@ -1,0 +1,10 @@
+{
+    "name": "Electrician",
+    "description": "Rewiring, lighting, fault finding and safety checks for homes and businesses.",
+    "type": "home",
+    "type_label": "Home Services",
+    "subtype": "electrician",
+    "subtype_label": "Electrician",
+    "sort": 81,
+    "preview": "preview.jpg"
+}

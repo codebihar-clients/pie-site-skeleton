@@ -1,0 +1,10 @@
+{
+    "name": "Writer",
+    "description": "Copywriting, editing and long-form writing for brands, publications and authors.",
+    "type": "creative",
+    "type_label": "Creative",
+    "subtype": "writer",
+    "subtype_label": "Writer",
+    "sort": 45,
+    "preview": "preview.jpg"
+}

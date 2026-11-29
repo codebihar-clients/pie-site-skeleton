@@ -1,0 +1,10 @@
+{
+    "name": "Real estate",
+    "description": "Local experts in buying, selling and renting, with honest advice at every step.",
+    "type": "business",
+    "type_label": "Business",
+    "subtype": "real-estate",
+    "subtype_label": "Real estate",
+    "sort": 4,
+    "preview": "preview.jpg"
+}

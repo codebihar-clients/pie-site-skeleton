@@ -1,0 +1,10 @@
+{
+    "name": "Clinic",
+    "description": "Experienced practitioners, unhurried appointments and a clear plan for your health.",
+    "type": "health",
+    "type_label": "Health & Wellness",
+    "subtype": "clinic",
+    "subtype_label": "Clinic",
+    "sort": 20,
+    "preview": "preview.jpg"
+}

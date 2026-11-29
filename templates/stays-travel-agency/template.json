@@ -1,0 +1,10 @@
+{
+    "name": "Travel agency",
+    "description": "Tailor-made holidays, honeymoons and group travel, planned by people who have been there.",
+    "type": "stays",
+    "type_label": "Travel & Stays",
+    "subtype": "travel-agency",
+    "subtype_label": "Travel agency",
+    "sort": 113,
+    "preview": "preview.jpg"
+}

@@ -1,0 +1,10 @@
+{
+    "name": "Bakery",
+    "description": "Slow-fermented bread, laminated pastries and celebration cakes, made by hand.",
+    "type": "food",
+    "type_label": "Food & Drink",
+    "subtype": "bakery",
+    "subtype_label": "Bakery",
+    "sort": 12,
+    "preview": "preview.jpg"
+}

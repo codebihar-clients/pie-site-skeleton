@@ -1,0 +1,10 @@
+{
+    "name": "Online course",
+    "description": "A practical online course with video lessons, exercises and a community of learners.",
+    "type": "education",
+    "type_label": "Education",
+    "subtype": "course",
+    "subtype_label": "Online course",
+    "sort": 72,
+    "preview": "preview.jpg"
+}

@@ -1,0 +1,214 @@
+{
+    "schema": 1,
+    "site": {
+        "name": "Hotel",
+        "lang": "en"
+    },
+    "theme": {
+        "colors": {
+            "primary": "#d9b47a",
+            "background": "#0f0f10",
+            "text": "#f3efe7",
+            "surface": "#19191b"
+        },
+        "fonts": {
+            "heading": "playfair",
+            "body": "inter"
+        },
+        "radius": "sm"
+    },
+    "nav": {
+        "links": [
+            {
+                "label": "About",
+                "href": "#s-about"
+            },
+            {
+                "label": "Rooms",
+                "href": "#s-rooms"
+            },
+            {
+                "label": "Gallery",
+                "href": "#s-gallery"
+            },
+            {
+                "label": "Contact",
+                "href": "#s-contact"
+            }
+        ],
+        "cta": {
+            "label": "Book your stay",
+            "href": "#s-contact"
+        }
+    },
+    "pages": [
+        {
+            "id": "p-home",
+            "slug": "/",
+            "title": "Home",
+            "seo": {
+                "description": ""
+            },
+            "sections": [
+                {
+                    "id": "s-hero",
+                    "type": "hero",
+                    "variant": "cover",
+                    "props": {
+                        "eyebrow": "Boutique hotel",
+                        "heading": "Stay somewhere you will remember",
+                        "text": "Thoughtfully designed rooms, a great breakfast and a warm welcome.",
+                        "primary": {
+                            "label": "Book your stay",
+                            "href": "#s-contact"
+                        },
+                        "secondary": {
+                            "label": "Learn more",
+                            "href": "#s-about"
+                        },
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-about",
+                    "type": "text",
+                    "variant": "image",
+                    "props": {
+                        "eyebrow": "Welcome",
+                        "heading": "Welcome",
+                        "body": "We are a small, independent hotel with big attention to detail.\n\nOur team knows the area well and is always happy to share tips.",
+                        "tone": "alt"
+                    }
+                },
+                {
+                    "id": "s-features",
+                    "type": "features",
+                    "variant": "grid",
+                    "props": {
+                        "eyebrow": "Highlights",
+                        "heading": "What to expect",
+                        "tone": "default"
+                    },
+                    "items": [
+                        {
+                            "id": "s-features-1",
+                            "title": "Rooms",
+                            "text": "Comfortable rooms designed for a good night's sleep."
+                        },
+                        {
+                            "id": "s-features-2",
+                            "title": "Restaurant",
+                            "text": "Seasonal food served all day."
+                        },
+                        {
+                            "id": "s-features-3",
+                            "title": "Location",
+                            "text": "Close to everything worth seeing."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-rooms",
+                    "type": "pricelist",
+                    "variant": "cards",
+                    "props": {
+                        "eyebrow": "Rooms",
+                        "heading": "Rooms and rates",
+                        "note": "Rates vary by season. Contact us for exact prices.",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-rooms-1",
+                            "name": "Classic room",
+                            "description": "Queen bed, rain shower",
+                            "price": "From 120"
+                        },
+                        {
+                            "id": "s-rooms-2",
+                            "name": "Deluxe room",
+                            "description": "King bed, city view",
+                            "price": "From 160"
+                        },
+                        {
+                            "id": "s-rooms-3",
+                            "name": "Suite",
+                            "description": "Separate living area",
+                            "price": "From 240"
+                        }
+                    ]
+                },
+                {
+                    "id": "s-gallery",
+                    "type": "gallery",
+                    "variant": "wide",
+                    "props": {
+                        "eyebrow": "Gallery",
+                        "heading": "Take a look",
+                        "tone": "default"
+                    },
+                    "items": []
+                },
+                {
+                    "id": "s-faq",
+                    "type": "faq",
+                    "variant": "split",
+                    "props": {
+                        "eyebrow": "FAQ",
+                        "heading": "Questions, answered",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-faq-1",
+                            "question": "What time is check-in?",
+                            "answer": "Check-in is from 15:00 and check-out is by 11:00. Ask us about early arrival."
+                        },
+                        {
+                            "id": "s-faq-2",
+                            "question": "Is breakfast included?",
+                            "answer": "Breakfast is available every morning. Let us know about dietary needs when you book."
+                        },
+                        {
+                            "id": "s-faq-3",
+                            "question": "Can I cancel?",
+                            "answer": "Please contact us and we will explain the cancellation terms for your booking."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-cta",
+                    "type": "cta",
+                    "variant": "band",
+                    "props": {
+                        "heading": "Ready to plan your stay?",
+                        "text": "Get in touch and we will help with everything.",
+                        "link": {
+                            "label": "Book your stay",
+                            "href": "#s-contact"
+                        },
+                        "tone": "inverse"
+                    }
+                },
+                {
+                    "id": "s-contact",
+                    "type": "contact",
+                    "variant": "split",
+                    "props": {
+                        "eyebrow": "Contact",
+                        "heading": "Get in touch",
+                        "text": "We would love to hear from you.",
+                        "email": "hello@example.com",
+                        "phone": "+1 555 0100",
+                        "address": "12 Example Street\nYour town",
+                        "tone": "alt"
+                    }
+                }
+            ]
+        }
+    ],
+    "footer": {
+        "text": "",
+        "social": []
+    }
+}

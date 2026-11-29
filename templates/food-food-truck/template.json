@@ -1,0 +1,10 @@
+{
+    "name": "Food truck",
+    "description": "Find us at markets, festivals and your next event. Follow along for this week's spots.",
+    "type": "food",
+    "type_label": "Food & Drink",
+    "subtype": "food-truck",
+    "subtype_label": "Food truck",
+    "sort": 15,
+    "preview": "preview.jpg"
+}

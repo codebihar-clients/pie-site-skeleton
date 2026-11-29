@@ -1,0 +1,10 @@
+{
+    "name": "Link in bio",
+    "description": "One line about you. Creator, maker, dreamer.",
+    "type": "personal",
+    "type_label": "Personal",
+    "subtype": "link-in-bio",
+    "subtype_label": "Link in bio",
+    "sort": 52,
+    "preview": "preview.jpg"
+}

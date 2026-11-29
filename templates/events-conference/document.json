@@ -1,0 +1,171 @@
+{
+    "schema": 1,
+    "site": {
+        "name": "Conference",
+        "lang": "en"
+    },
+    "theme": {
+        "colors": {
+            "primary": "#1d5bd8",
+            "background": "#f6f8fc",
+            "text": "#0d1526",
+            "surface": "#ffffff"
+        },
+        "fonts": {
+            "heading": "manrope",
+            "body": "manrope"
+        },
+        "radius": "md"
+    },
+    "nav": {
+        "links": [
+            {
+                "label": "About",
+                "href": "#s-story"
+            },
+            {
+                "label": "Schedule",
+                "href": "#s-schedule"
+            },
+            {
+                "label": "Questions",
+                "href": "#s-faq"
+            }
+        ]
+    },
+    "pages": [
+        {
+            "id": "p-home",
+            "slug": "/",
+            "title": "Home",
+            "seo": {
+                "description": ""
+            },
+            "sections": [
+                {
+                    "id": "s-hero",
+                    "type": "hero",
+                    "variant": "centered",
+                    "props": {
+                        "eyebrow": "Conference",
+                        "heading": "A day of ideas, talks and good conversations",
+                        "text": "Speakers, workshops and people worth meeting, all in one place.",
+                        "primary": {
+                            "label": "Get your ticket",
+                            "href": "#s-rsvp"
+                        },
+                        "secondary": {
+                            "label": "Schedule",
+                            "href": "#s-schedule"
+                        },
+                        "note": "Date to be announced  ·  Venue, city",
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-story",
+                    "type": "text",
+                    "variant": "center",
+                    "props": {
+                        "eyebrow": "About",
+                        "heading": "About the event",
+                        "body": "A single-track conference for people who build things. Practical talks, honest discussion and plenty of time to meet each other.\n\nTickets include lunch, coffee and the evening social.",
+                        "tone": "alt"
+                    }
+                },
+                {
+                    "id": "s-schedule",
+                    "type": "schedule",
+                    "variant": "list",
+                    "props": {
+                        "eyebrow": "Schedule",
+                        "heading": "The day",
+                        "date": "Date to be announced",
+                        "location": "Venue, city",
+                        "tone": "default"
+                    },
+                    "items": [
+                        {
+                            "id": "s-schedule-1",
+                            "time": "09:00",
+                            "title": "Registration and coffee"
+                        },
+                        {
+                            "id": "s-schedule-2",
+                            "time": "10:00",
+                            "title": "Opening keynote",
+                            "speaker": "Speaker name"
+                        },
+                        {
+                            "id": "s-schedule-3",
+                            "time": "11:30",
+                            "title": "Talks",
+                            "text": "Three short talks on what is next."
+                        },
+                        {
+                            "id": "s-schedule-4",
+                            "time": "13:00",
+                            "title": "Lunch"
+                        },
+                        {
+                            "id": "s-schedule-5",
+                            "time": "14:00",
+                            "title": "Workshops",
+                            "text": "Hands-on sessions, choose one."
+                        },
+                        {
+                            "id": "s-schedule-6",
+                            "time": "17:00",
+                            "title": "Evening social"
+                        }
+                    ]
+                },
+                {
+                    "id": "s-faq",
+                    "type": "faq",
+                    "variant": "centered",
+                    "props": {
+                        "eyebrow": "FAQ",
+                        "heading": "Questions, answered",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-faq-1",
+                            "question": "Who is it for?",
+                            "answer": "Anyone who builds, designs or runs products, from first job to founder."
+                        },
+                        {
+                            "id": "s-faq-2",
+                            "question": "Will talks be recorded?",
+                            "answer": "Yes, recordings are shared with ticket holders after the event."
+                        },
+                        {
+                            "id": "s-faq-3",
+                            "question": "Is the venue accessible?",
+                            "answer": "Yes. Contact us about any access needs and we will help."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-rsvp",
+                    "type": "cta",
+                    "variant": "band",
+                    "props": {
+                        "heading": "Will you join us?",
+                        "text": "Let us know if you can make it.",
+                        "link": {
+                            "label": "Get your ticket",
+                            "href": "mailto:hello@example.com"
+                        },
+                        "tone": "primary"
+                    }
+                }
+            ]
+        }
+    ],
+    "footer": {
+        "text": "",
+        "social": []
+    }
+}

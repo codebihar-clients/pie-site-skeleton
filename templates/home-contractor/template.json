@@ -1,0 +1,10 @@
+{
+    "name": "Contractor",
+    "description": "Extensions, kitchens and full renovations, managed from first drawing to final finish.",
+    "type": "home",
+    "type_label": "Home Services",
+    "subtype": "contractor",
+    "subtype_label": "Contractor",
+    "sort": 83,
+    "preview": "preview.jpg"
+}

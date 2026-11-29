@@ -1,0 +1,10 @@
+{
+    "name": "Boutique",
+    "description": "A carefully chosen collection from independent designers and makers.",
+    "type": "retail",
+    "type_label": "Retail",
+    "subtype": "boutique",
+    "subtype_label": "Boutique",
+    "sort": 90,
+    "preview": "preview.jpg"
+}

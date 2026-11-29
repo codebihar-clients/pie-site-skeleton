@@ -1,0 +1,10 @@
+{
+    "name": "Conference",
+    "description": "Speakers, workshops and people worth meeting, all in one place.",
+    "type": "events",
+    "type_label": "Events",
+    "subtype": "conference",
+    "subtype_label": "Conference",
+    "sort": 61,
+    "preview": "preview.jpg"
+}

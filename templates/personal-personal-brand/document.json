@@ -1,0 +1,156 @@
+{
+    "schema": 1,
+    "site": {
+        "name": "Personal brand",
+        "lang": "en"
+    },
+    "theme": {
+        "colors": {
+            "primary": "#c8501d",
+            "background": "#faf7f2",
+            "text": "#1b1712",
+            "surface": "#ffffff"
+        },
+        "fonts": {
+            "heading": "fraunces",
+            "body": "inter"
+        },
+        "radius": "md"
+    },
+    "nav": {
+        "links": [
+            {
+                "label": "Work",
+                "href": "#s-work"
+            },
+            {
+                "label": "Services",
+                "href": "#s-services"
+            },
+            {
+                "label": "About",
+                "href": "#s-about"
+            },
+            {
+                "label": "Contact",
+                "href": "#s-contact"
+            }
+        ],
+        "cta": {
+            "label": "Work with me",
+            "href": "#s-contact"
+        }
+    },
+    "pages": [
+        {
+            "id": "p-home",
+            "slug": "/",
+            "title": "Home",
+            "seo": {
+                "description": ""
+            },
+            "sections": [
+                {
+                    "id": "s-hero",
+                    "type": "hero",
+                    "variant": "minimal",
+                    "props": {
+                        "eyebrow": "Speaker, writer, founder",
+                        "heading": "I help people do their best work",
+                        "text": "Talks, writing and workshops on focus, leadership and building things that last.",
+                        "primary": {
+                            "label": "Work with me",
+                            "href": "#s-contact"
+                        },
+                        "secondary": {
+                            "label": "See the work",
+                            "href": "#s-work"
+                        },
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-work",
+                    "type": "gallery",
+                    "variant": "mosaic",
+                    "props": {
+                        "eyebrow": "Work",
+                        "heading": "Selected work",
+                        "tone": "alt"
+                    },
+                    "items": []
+                },
+                {
+                    "id": "s-services",
+                    "type": "features",
+                    "variant": "numbered",
+                    "props": {
+                        "eyebrow": "Services",
+                        "heading": "How I can help",
+                        "tone": "default"
+                    },
+                    "items": [
+                        {
+                            "id": "s-services-1",
+                            "title": "Speaking",
+                            "text": "Keynotes and talks for conferences and teams."
+                        },
+                        {
+                            "id": "s-services-2",
+                            "title": "Workshops",
+                            "text": "Practical sessions your team can use the next day."
+                        },
+                        {
+                            "id": "s-services-3",
+                            "title": "Writing",
+                            "text": "Essays and a newsletter on work and life."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-about",
+                    "type": "text",
+                    "variant": "image",
+                    "props": {
+                        "eyebrow": "About",
+                        "heading": "About",
+                        "body": "I have spent years building teams and products, and now I share what I have learned along the way.\n\nGet in touch for speaking, workshops or a conversation.",
+                        "tone": "alt"
+                    }
+                },
+                {
+                    "id": "s-cta",
+                    "type": "cta",
+                    "variant": "split",
+                    "props": {
+                        "heading": "Have a project in mind?",
+                        "text": "Tell me about it and I will reply within a couple of days.",
+                        "link": {
+                            "label": "Work with me",
+                            "href": "#s-contact"
+                        },
+                        "tone": "primary"
+                    }
+                },
+                {
+                    "id": "s-contact",
+                    "type": "contact",
+                    "variant": "simple",
+                    "props": {
+                        "eyebrow": "Contact",
+                        "heading": "Get in touch",
+                        "text": "We would love to hear from you.",
+                        "email": "hello@example.com",
+                        "phone": "+1 555 0100",
+                        "address": "12 Example Street\nYour town",
+                        "tone": "alt"
+                    }
+                }
+            ]
+        }
+    ],
+    "footer": {
+        "text": "",
+        "social": []
+    }
+}

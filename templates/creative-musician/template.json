@@ -1,0 +1,10 @@
+{
+    "name": "Musician",
+    "description": "Listen to the latest release, catch a show or book for your event.",
+    "type": "creative",
+    "type_label": "Creative",
+    "subtype": "musician",
+    "subtype_label": "Musician",
+    "sort": 43,
+    "preview": "preview.jpg"
+}

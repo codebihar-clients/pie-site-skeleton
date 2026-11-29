@@ -1,0 +1,10 @@
+{
+    "name": "Dentist",
+    "description": "Check-ups, hygiene and treatment in a calm, modern practice. Nervous patients welcome.",
+    "type": "health",
+    "type_label": "Health & Wellness",
+    "subtype": "dentist",
+    "subtype_label": "Dentist",
+    "sort": 21,
+    "preview": "preview.jpg"
+}

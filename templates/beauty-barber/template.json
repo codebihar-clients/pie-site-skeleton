@@ -1,0 +1,10 @@
+{
+    "name": "Barber",
+    "description": "Walk in or book ahead. Good conversation always included.",
+    "type": "beauty",
+    "type_label": "Beauty",
+    "subtype": "barber",
+    "subtype_label": "Barber",
+    "sort": 31,
+    "preview": "preview.jpg"
+}

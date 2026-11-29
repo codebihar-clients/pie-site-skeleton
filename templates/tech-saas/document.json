@@ -1,0 +1,211 @@
+{
+    "schema": 1,
+    "site": {
+        "name": "SaaS",
+        "lang": "en"
+    },
+    "theme": {
+        "colors": {
+            "primary": "#3655d4",
+            "background": "#ffffff",
+            "text": "#0f172a",
+            "surface": "#f6f8fb"
+        },
+        "fonts": {
+            "heading": "inter",
+            "body": "inter"
+        },
+        "radius": "md"
+    },
+    "nav": {
+        "links": [
+            {
+                "label": "Features",
+                "href": "#s-features"
+            },
+            {
+                "label": "How it works",
+                "href": "#s-how"
+            },
+            {
+                "label": "Pricing",
+                "href": "#s-pricing"
+            },
+            {
+                "label": "FAQ",
+                "href": "#s-faq"
+            }
+        ]
+    },
+    "pages": [
+        {
+            "id": "p-home",
+            "slug": "/",
+            "title": "Home",
+            "seo": {
+                "description": ""
+            },
+            "sections": [
+                {
+                    "id": "s-hero",
+                    "type": "hero",
+                    "variant": "centered",
+                    "props": {
+                        "eyebrow": "For growing teams",
+                        "heading": "Work moves faster when everyone is on the same page",
+                        "text": "One place for your team's projects, docs and decisions.",
+                        "primary": {
+                            "label": "Start free",
+                            "href": "#s-cta"
+                        },
+                        "secondary": {
+                            "label": "See features",
+                            "href": "#s-features"
+                        },
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-features",
+                    "type": "features",
+                    "variant": "grid",
+                    "props": {
+                        "eyebrow": "Features",
+                        "heading": "Everything you need, nothing you do not",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-features-1",
+                            "title": "Projects",
+                            "text": "Plan and track work across teams."
+                        },
+                        {
+                            "id": "s-features-2",
+                            "title": "Docs",
+                            "text": "Write, share and find knowledge in one place."
+                        },
+                        {
+                            "id": "s-features-3",
+                            "title": "Automations",
+                            "text": "Let the busywork run itself."
+                        },
+                        {
+                            "id": "s-features-4",
+                            "title": "Integrations",
+                            "text": "Works with the tools you already use."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-how",
+                    "type": "steps",
+                    "variant": "row",
+                    "props": {
+                        "eyebrow": "How it works",
+                        "heading": "Up and running in minutes",
+                        "tone": "default"
+                    },
+                    "items": [
+                        {
+                            "id": "s-how-1",
+                            "title": "Sign up",
+                            "text": "Create an account in under a minute."
+                        },
+                        {
+                            "id": "s-how-2",
+                            "title": "Set up",
+                            "text": "Connect your tools and invite your team."
+                        },
+                        {
+                            "id": "s-how-3",
+                            "title": "Get going",
+                            "text": "Start seeing results from day one."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-pricing",
+                    "type": "pricelist",
+                    "variant": "cards",
+                    "props": {
+                        "eyebrow": "Pricing",
+                        "heading": "Simple pricing",
+                        "text": "Start free and upgrade when you are ready.",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-pricing-1",
+                            "name": "Starter",
+                            "description": "For small teams getting started",
+                            "price": "Free"
+                        },
+                        {
+                            "id": "s-pricing-2",
+                            "name": "Team",
+                            "description": "Per user, billed monthly",
+                            "price": "8 / month"
+                        },
+                        {
+                            "id": "s-pricing-3",
+                            "name": "Business",
+                            "description": "Advanced controls and support",
+                            "price": "16 / month"
+                        }
+                    ]
+                },
+                {
+                    "id": "s-faq",
+                    "type": "faq",
+                    "variant": "centered",
+                    "props": {
+                        "eyebrow": "FAQ",
+                        "heading": "Questions, answered",
+                        "tone": "default"
+                    },
+                    "items": [
+                        {
+                            "id": "s-faq-1",
+                            "question": "Is there a free trial?",
+                            "answer": "Yes. Try everything free, no card required."
+                        },
+                        {
+                            "id": "s-faq-2",
+                            "question": "Can I cancel any time?",
+                            "answer": "Yes. Cancel from your account in a couple of clicks."
+                        },
+                        {
+                            "id": "s-faq-3",
+                            "question": "Who owns my data?",
+                            "answer": "You do. Export or delete it from your account at any time."
+                        },
+                        {
+                            "id": "s-faq-4",
+                            "question": "Do you offer support?",
+                            "answer": "Yes. Our team answers questions by email, usually within one working day."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-cta",
+                    "type": "cta",
+                    "variant": "band",
+                    "props": {
+                        "heading": "Ready to get started?",
+                        "text": "It only takes a minute.",
+                        "link": {
+                            "label": "Start free",
+                            "href": "mailto:hello@example.com"
+                        },
+                        "tone": "primary"
+                    }
+                }
+            ]
+        }
+    ],
+    "footer": {
+        "text": "",
+        "social": []
+    }
+}

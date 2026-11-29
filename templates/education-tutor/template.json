@@ -1,0 +1,10 @@
+{
+    "name": "Tutor",
+    "description": "One-to-one tutoring in maths, science and English, online or in person.",
+    "type": "education",
+    "type_label": "Education",
+    "subtype": "tutor",
+    "subtype_label": "Tutor",
+    "sort": 70,
+    "preview": "preview.jpg"
+}

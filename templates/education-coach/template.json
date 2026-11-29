@@ -1,0 +1,10 @@
+{
+    "name": "Coach",
+    "description": "One-to-one coaching for people navigating career changes, leadership and big decisions.",
+    "type": "education",
+    "type_label": "Education",
+    "subtype": "coach",
+    "subtype_label": "Coach",
+    "sort": 73,
+    "preview": "preview.jpg"
+}

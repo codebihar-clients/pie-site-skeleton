@@ -1,0 +1,10 @@
+{
+    "name": "School",
+    "description": "A caring school community where every child is known and encouraged.",
+    "type": "education",
+    "type_label": "Education",
+    "subtype": "school",
+    "subtype_label": "School",
+    "sort": 71,
+    "preview": "preview.jpg"
+}

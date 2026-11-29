@@ -1,0 +1,170 @@
+{
+    "schema": 1,
+    "site": {
+        "name": "Resume / CV",
+        "lang": "en"
+    },
+    "theme": {
+        "colors": {
+            "primary": "#3655d4",
+            "background": "#ffffff",
+            "text": "#0f172a",
+            "surface": "#f6f8fb"
+        },
+        "fonts": {
+            "heading": "inter",
+            "body": "inter"
+        },
+        "radius": "md"
+    },
+    "nav": {
+        "links": [
+            {
+                "label": "About",
+                "href": "#s-about"
+            },
+            {
+                "label": "Experience",
+                "href": "#s-experience"
+            },
+            {
+                "label": "Contact",
+                "href": "#s-contact"
+            }
+        ],
+        "cta": {
+            "label": "Get in touch",
+            "href": "#s-contact"
+        }
+    },
+    "pages": [
+        {
+            "id": "p-home",
+            "slug": "/",
+            "title": "Home",
+            "seo": {
+                "description": ""
+            },
+            "sections": [
+                {
+                    "id": "s-hero",
+                    "type": "hero",
+                    "variant": "minimal",
+                    "props": {
+                        "eyebrow": "Resume",
+                        "heading": "Hi, I am Alex. I build products people use every day.",
+                        "text": "Product designer with a background in engineering. Open to new opportunities.",
+                        "primary": {
+                            "label": "Get in touch",
+                            "href": "#s-contact"
+                        },
+                        "secondary": {
+                            "label": "Experience",
+                            "href": "#s-experience"
+                        },
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-about",
+                    "type": "text",
+                    "variant": "left",
+                    "props": {
+                        "eyebrow": "About",
+                        "heading": "About",
+                        "body": "I like working at the point where design meets engineering, turning complicated problems into simple tools.\n\nOutside work I mentor early-career designers and take a lot of photographs.",
+                        "tone": "alt"
+                    }
+                },
+                {
+                    "id": "s-experience",
+                    "type": "timeline",
+                    "variant": "list",
+                    "props": {
+                        "eyebrow": "Experience",
+                        "heading": "Where I have worked",
+                        "tone": "default"
+                    },
+                    "items": [
+                        {
+                            "id": "s-experience-1",
+                            "period": "2022 to now",
+                            "title": "Senior Product Designer",
+                            "org": "Company name",
+                            "text": "Leading design for the core product, working closely with engineering and research."
+                        },
+                        {
+                            "id": "s-experience-2",
+                            "period": "2019 to 2022",
+                            "title": "Product Designer",
+                            "org": "Company name",
+                            "text": "Designed and shipped features across web and mobile."
+                        },
+                        {
+                            "id": "s-experience-3",
+                            "period": "2015 to 2019",
+                            "title": "BSc Computer Science",
+                            "org": "University name"
+                        }
+                    ]
+                },
+                {
+                    "id": "s-skills",
+                    "type": "features",
+                    "variant": "split",
+                    "props": {
+                        "eyebrow": "Skills",
+                        "heading": "What I do best",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-skills-1",
+                            "title": "Product design",
+                            "text": "Research, flows and interfaces from idea to release."
+                        },
+                        {
+                            "id": "s-skills-2",
+                            "title": "Prototyping",
+                            "text": "Fast, realistic prototypes to test ideas early."
+                        },
+                        {
+                            "id": "s-skills-3",
+                            "title": "Front-end",
+                            "text": "Comfortable shipping production code when it helps."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-cta",
+                    "type": "cta",
+                    "variant": "band",
+                    "props": {
+                        "heading": "Let's work together",
+                        "text": "I am open to new roles and freelance projects.",
+                        "link": {
+                            "label": "Get in touch",
+                            "href": "#s-contact"
+                        },
+                        "tone": "inverse"
+                    }
+                },
+                {
+                    "id": "s-contact",
+                    "type": "contact",
+                    "variant": "simple",
+                    "props": {
+                        "eyebrow": "Contact",
+                        "heading": "Say hello",
+                        "email": "hello@example.com",
+                        "tone": "alt"
+                    }
+                }
+            ]
+        }
+    ],
+    "footer": {
+        "text": "",
+        "social": []
+    }
+}

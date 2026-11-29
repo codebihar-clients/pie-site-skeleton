@@ -1,0 +1,244 @@
+{
+    "schema": 1,
+    "site": {
+        "name": "Café",
+        "lang": "en"
+    },
+    "theme": {
+        "colors": {
+            "primary": "#9a5f33",
+            "background": "#f6f0e6",
+            "text": "#2b2118",
+            "surface": "#fffaf2"
+        },
+        "fonts": {
+            "heading": "dm-serif",
+            "body": "dm-sans"
+        },
+        "radius": "md"
+    },
+    "nav": {
+        "links": [
+            {
+                "label": "Menu",
+                "href": "#s-menu"
+            },
+            {
+                "label": "About",
+                "href": "#s-about"
+            },
+            {
+                "label": "Hours",
+                "href": "#s-hours"
+            },
+            {
+                "label": "Contact",
+                "href": "#s-contact"
+            }
+        ],
+        "cta": {
+            "label": "See the menu",
+            "href": "#s-contact"
+        }
+    },
+    "pages": [
+        {
+            "id": "p-home",
+            "slug": "/",
+            "title": "Home",
+            "seo": {
+                "description": ""
+            },
+            "sections": [
+                {
+                    "id": "s-hero",
+                    "type": "hero",
+                    "variant": "cover",
+                    "props": {
+                        "eyebrow": "Coffee and kitchen",
+                        "heading": "Good coffee, slow mornings",
+                        "text": "Specialty coffee, fresh bakes and all-day breakfast in a room you will want to stay in.",
+                        "primary": {
+                            "label": "See the menu",
+                            "href": "#s-contact"
+                        },
+                        "secondary": {
+                            "label": "View the menu",
+                            "href": "#s-menu"
+                        },
+                        "note": "Open every day",
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-about",
+                    "type": "text",
+                    "variant": "image-left",
+                    "props": {
+                        "eyebrow": "About",
+                        "heading": "Our café",
+                        "body": "We roast in small batches and bake every morning, so what you get is always fresh.\n\nBring a book, bring a friend or bring your laptop. There is always a seat by the window.",
+                        "tone": "alt"
+                    }
+                },
+                {
+                    "id": "s-menu",
+                    "type": "pricelist",
+                    "variant": "menu",
+                    "props": {
+                        "eyebrow": "Menu",
+                        "heading": "On the menu",
+                        "note": "Please tell us about any allergies when you order.",
+                        "tone": "default"
+                    },
+                    "items": [
+                        {
+                            "id": "s-menu-1",
+                            "name": "Espresso",
+                            "description": "Our house blend, chocolate and cherry notes",
+                            "price": "3",
+                            "category": "Coffee"
+                        },
+                        {
+                            "id": "s-menu-2",
+                            "name": "Flat white",
+                            "description": "Double shot, silky milk",
+                            "price": "4",
+                            "category": "Coffee",
+                            "tag": "Popular"
+                        },
+                        {
+                            "id": "s-menu-3",
+                            "name": "Filter of the day",
+                            "description": "Ask about this week's single origin",
+                            "price": "4",
+                            "category": "Coffee"
+                        },
+                        {
+                            "id": "s-menu-4",
+                            "name": "Avocado toast",
+                            "description": "Sourdough, chilli, lime, seeds",
+                            "price": "11",
+                            "category": "Breakfast",
+                            "tag": "Vegan"
+                        },
+                        {
+                            "id": "s-menu-5",
+                            "name": "Eggs your way",
+                            "description": "Toast, butter, house relish",
+                            "price": "9",
+                            "category": "Breakfast"
+                        },
+                        {
+                            "id": "s-menu-6",
+                            "name": "Granola bowl",
+                            "description": "Yoghurt, fruit, honey",
+                            "price": "8",
+                            "category": "Breakfast"
+                        },
+                        {
+                            "id": "s-menu-7",
+                            "name": "Croissant",
+                            "description": "Baked every morning",
+                            "price": "3",
+                            "category": "Bakes"
+                        },
+                        {
+                            "id": "s-menu-8",
+                            "name": "Banana bread",
+                            "description": "Toasted, with butter",
+                            "price": "4",
+                            "category": "Bakes"
+                        }
+                    ]
+                },
+                {
+                    "id": "s-gallery",
+                    "type": "gallery",
+                    "variant": "mosaic",
+                    "props": {
+                        "eyebrow": "Gallery",
+                        "heading": "A look inside",
+                        "tone": "alt"
+                    },
+                    "items": []
+                },
+                {
+                    "id": "s-hours",
+                    "type": "hours",
+                    "variant": "card",
+                    "props": {
+                        "eyebrow": "Visit",
+                        "heading": "Opening hours",
+                        "text": "Walk-ins welcome. Book ahead for groups and weekends.",
+                        "note": "Hours may change on public holidays.",
+                        "tone": "inverse"
+                    },
+                    "items": [
+                        {
+                            "id": "s-hours-1",
+                            "days": "Monday to Thursday",
+                            "time": "12:00 to 22:00"
+                        },
+                        {
+                            "id": "s-hours-2",
+                            "days": "Friday and Saturday",
+                            "time": "12:00 to 23:00"
+                        },
+                        {
+                            "id": "s-hours-3",
+                            "days": "Sunday",
+                            "time": "12:00 to 21:00"
+                        }
+                    ]
+                },
+                {
+                    "id": "s-faq",
+                    "type": "faq",
+                    "variant": "centered",
+                    "props": {
+                        "eyebrow": "FAQ",
+                        "heading": "Questions, answered",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-faq-1",
+                            "question": "Do you take reservations?",
+                            "answer": "Yes. Call us or use the booking button and we will hold a table for you."
+                        },
+                        {
+                            "id": "s-faq-2",
+                            "question": "Do you cater for dietary needs?",
+                            "answer": "Many dishes are vegetarian, vegan or gluten free, and our team is happy to adapt where we can. Tell us about allergies when you order."
+                        },
+                        {
+                            "id": "s-faq-3",
+                            "question": "Can we book for a group?",
+                            "answer": "We love groups. Get in touch and we will put together something special."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-contact",
+                    "type": "contact",
+                    "variant": "split",
+                    "props": {
+                        "eyebrow": "Contact",
+                        "heading": "Find us",
+                        "text": "We would love to hear from you.",
+                        "email": "hello@example.com",
+                        "phone": "+1 555 0100",
+                        "address": "12 Example Street\nYour town",
+                        "hours": "Monday to Thursday: 12:00 to 22:00\nFriday and Saturday: 12:00 to 23:00\nSunday: 12:00 to 21:00",
+                        "tone": "default"
+                    }
+                }
+            ]
+        }
+    ],
+    "footer": {
+        "text": "",
+        "social": []
+    }
+}

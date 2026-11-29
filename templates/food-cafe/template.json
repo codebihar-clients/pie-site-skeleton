@@ -1,0 +1,10 @@
+{
+    "name": "Café",
+    "description": "Specialty coffee, fresh bakes and all-day breakfast in a room you will want to stay in.",
+    "type": "food",
+    "type_label": "Food & Drink",
+    "subtype": "cafe",
+    "subtype_label": "Café",
+    "sort": 11,
+    "preview": "preview.jpg"
+}

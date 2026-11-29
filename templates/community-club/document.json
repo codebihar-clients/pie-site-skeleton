@@ -1,0 +1,172 @@
+{
+    "schema": 1,
+    "site": {
+        "name": "Club",
+        "lang": "en"
+    },
+    "theme": {
+        "colors": {
+            "primary": "#1d5bd8",
+            "background": "#f6f8fc",
+            "text": "#0d1526",
+            "surface": "#ffffff"
+        },
+        "fonts": {
+            "heading": "manrope",
+            "body": "manrope"
+        },
+        "radius": "md"
+    },
+    "nav": {
+        "links": [
+            {
+                "label": "What we do",
+                "href": "#s-work"
+            },
+            {
+                "label": "About",
+                "href": "#s-about"
+            },
+            {
+                "label": "Get involved",
+                "href": "#s-involved"
+            },
+            {
+                "label": "Contact",
+                "href": "#s-contact"
+            }
+        ],
+        "cta": {
+            "label": "Join the club",
+            "href": "#s-contact"
+        }
+    },
+    "pages": [
+        {
+            "id": "p-home",
+            "slug": "/",
+            "title": "Home",
+            "seo": {
+                "description": ""
+            },
+            "sections": [
+                {
+                    "id": "s-hero",
+                    "type": "hero",
+                    "variant": "split",
+                    "props": {
+                        "eyebrow": "Sports and social club",
+                        "heading": "Play, train and belong",
+                        "text": "A friendly club for all ages and abilities. New members always welcome.",
+                        "primary": {
+                            "label": "Join the club",
+                            "href": "#s-cta"
+                        },
+                        "secondary": {
+                            "label": "What we do",
+                            "href": "#s-work"
+                        },
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-work",
+                    "type": "features",
+                    "variant": "grid",
+                    "props": {
+                        "eyebrow": "What we do",
+                        "heading": "How we help",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-work-1",
+                            "title": "Training sessions",
+                            "text": "Coached sessions for every level."
+                        },
+                        {
+                            "id": "s-work-2",
+                            "title": "Matches and events",
+                            "text": "Fixtures, tournaments and socials."
+                        },
+                        {
+                            "id": "s-work-3",
+                            "title": "Juniors",
+                            "text": "Programmes for younger members."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-about",
+                    "type": "text",
+                    "variant": "image",
+                    "props": {
+                        "eyebrow": "About",
+                        "heading": "About the club",
+                        "body": "We are run by volunteers who love the game and the people who play it.\n\nCome along to a session and give it a try.",
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-involved",
+                    "type": "steps",
+                    "variant": "row",
+                    "props": {
+                        "eyebrow": "Get involved",
+                        "heading": "Ways to help",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-involved-1",
+                            "title": "Volunteer",
+                            "text": "Give a few hours and make a real difference."
+                        },
+                        {
+                            "id": "s-involved-2",
+                            "title": "Donate",
+                            "text": "Every gift, large or small, keeps our work going."
+                        },
+                        {
+                            "id": "s-involved-3",
+                            "title": "Spread the word",
+                            "text": "Tell friends and follow along."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-cta",
+                    "type": "cta",
+                    "variant": "band",
+                    "props": {
+                        "heading": "Be part of it",
+                        "text": "Join us and help make a difference.",
+                        "link": {
+                            "label": "Join the club",
+                            "href": "#s-contact"
+                        },
+                        "tone": "primary"
+                    }
+                },
+                {
+                    "id": "s-contact",
+                    "type": "contact",
+                    "variant": "simple",
+                    "props": {
+                        "eyebrow": "Contact",
+                        "heading": "Get in touch",
+                        "text": "We would love to hear from you.",
+                        "email": "hello@example.com",
+                        "phone": "+1 555 0100",
+                        "address": "12 Example Street\nYour town",
+                        "tone": "alt"
+                    }
+                }
+            ]
+        }
+    ],
+    "footer": {
+        "text": "",
+        "social": []
+    }
+}

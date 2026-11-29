@@ -1,0 +1,10 @@
+{
+    "name": "Gym",
+    "description": "Open gym, small group classes and coaching for every level, in a space built to train.",
+    "type": "health",
+    "type_label": "Health & Wellness",
+    "subtype": "gym",
+    "subtype_label": "Gym",
+    "sort": 22,
+    "preview": "preview.jpg"
+}

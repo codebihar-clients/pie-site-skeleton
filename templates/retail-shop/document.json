@@ -1,0 +1,151 @@
+{
+    "schema": 1,
+    "site": {
+        "name": "Local shop",
+        "lang": "en"
+    },
+    "theme": {
+        "colors": {
+            "primary": "#c8501d",
+            "background": "#faf7f2",
+            "text": "#1b1712",
+            "surface": "#ffffff"
+        },
+        "fonts": {
+            "heading": "fraunces",
+            "body": "inter"
+        },
+        "radius": "md"
+    },
+    "nav": {
+        "links": [
+            {
+                "label": "In store",
+                "href": "#s-collections"
+            },
+            {
+                "label": "About",
+                "href": "#s-about"
+            },
+            {
+                "label": "Visit",
+                "href": "#s-hours"
+            }
+        ],
+        "cta": {
+            "label": "Find us",
+            "href": "#s-contact"
+        }
+    },
+    "pages": [
+        {
+            "id": "p-home",
+            "slug": "/",
+            "title": "Home",
+            "seo": {
+                "description": ""
+            },
+            "sections": [
+                {
+                    "id": "s-hero",
+                    "type": "hero",
+                    "variant": "split",
+                    "props": {
+                        "eyebrow": "Local shop",
+                        "heading": "Everything you need, right around the corner",
+                        "text": "Quality everyday goods, friendly service and fair prices.",
+                        "primary": {
+                            "label": "Find us",
+                            "href": "#s-contact"
+                        },
+                        "secondary": {
+                            "label": "Our story",
+                            "href": "#s-about"
+                        },
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-collections",
+                    "type": "features",
+                    "variant": "grid",
+                    "props": {
+                        "eyebrow": "In store",
+                        "heading": "What you will find",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-collections-1",
+                            "title": "Fresh produce",
+                            "text": "Delivered daily from local suppliers."
+                        },
+                        {
+                            "id": "s-collections-2",
+                            "title": "Everyday essentials",
+                            "text": "All the basics, always in stock."
+                        },
+                        {
+                            "id": "s-collections-3",
+                            "title": "Local favourites",
+                            "text": "Products made nearby."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-about",
+                    "type": "text",
+                    "variant": "image-left",
+                    "props": {
+                        "eyebrow": "About",
+                        "heading": "About us",
+                        "body": "We are proud to be part of the neighbourhood. Come in and say hello.\n\nLooking for something we do not stock? Ask and we will try to get it.",
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-hours",
+                    "type": "hours",
+                    "variant": "card",
+                    "props": {
+                        "eyebrow": "Visit",
+                        "heading": "Opening hours",
+                        "text": "Come and say hello.",
+                        "tone": "inverse"
+                    },
+                    "items": [
+                        {
+                            "id": "s-hours-1",
+                            "days": "Monday to Saturday",
+                            "time": "10:00 to 18:00"
+                        },
+                        {
+                            "id": "s-hours-2",
+                            "days": "Sunday",
+                            "time": "11:00 to 16:00"
+                        }
+                    ]
+                },
+                {
+                    "id": "s-contact",
+                    "type": "contact",
+                    "variant": "split",
+                    "props": {
+                        "eyebrow": "Contact",
+                        "heading": "Find us",
+                        "text": "We would love to hear from you.",
+                        "email": "hello@example.com",
+                        "phone": "+1 555 0100",
+                        "address": "12 Example Street\nYour town",
+                        "hours": "Monday to Saturday: 10:00 to 18:00\nSunday: 11:00 to 16:00",
+                        "tone": "alt"
+                    }
+                }
+            ]
+        }
+    ],
+    "footer": {
+        "text": "",
+        "social": []
+    }
+}

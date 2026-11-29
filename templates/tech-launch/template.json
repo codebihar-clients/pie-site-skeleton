@@ -1,0 +1,10 @@
+{
+    "name": "Product launch",
+    "description": "Designed from scratch to be faster, simpler and more delightful to use.",
+    "type": "tech",
+    "type_label": "Tech",
+    "subtype": "launch",
+    "subtype_label": "Product launch",
+    "sort": 122,
+    "preview": "preview.jpg"
+}

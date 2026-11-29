@@ -1,0 +1,10 @@
+{
+    "name": "Photographer",
+    "description": "Portraits, weddings and brand photography with a natural, honest style.",
+    "type": "creative",
+    "type_label": "Creative",
+    "subtype": "photographer",
+    "subtype_label": "Photographer",
+    "sort": 40,
+    "preview": "preview.jpg"
+}

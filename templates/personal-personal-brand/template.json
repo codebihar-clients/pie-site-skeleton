@@ -1,0 +1,10 @@
+{
+    "name": "Personal brand",
+    "description": "Talks, writing and workshops on focus, leadership and building things that last.",
+    "type": "personal",
+    "type_label": "Personal",
+    "subtype": "personal-brand",
+    "subtype_label": "Personal brand",
+    "sort": 51,
+    "preview": "preview.jpg"
+}

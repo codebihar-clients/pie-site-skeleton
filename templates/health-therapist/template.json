@@ -1,0 +1,10 @@
+{
+    "name": "Therapist",
+    "description": "Confidential, compassionate support for anxiety, stress, relationships and life changes.",
+    "type": "health",
+    "type_label": "Health & Wellness",
+    "subtype": "therapist",
+    "subtype_label": "Therapist",
+    "sort": 25,
+    "preview": "preview.jpg"
+}

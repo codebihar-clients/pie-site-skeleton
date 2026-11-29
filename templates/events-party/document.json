@@ -1,0 +1,149 @@
+{
+    "schema": 1,
+    "site": {
+        "name": "Party",
+        "lang": "en"
+    },
+    "theme": {
+        "colors": {
+            "primary": "#f2542d",
+            "background": "#fff8f3",
+            "text": "#1f140f",
+            "surface": "#ffffff"
+        },
+        "fonts": {
+            "heading": "syne",
+            "body": "manrope"
+        },
+        "radius": "lg"
+    },
+    "nav": {
+        "links": [
+            {
+                "label": "About",
+                "href": "#s-story"
+            },
+            {
+                "label": "Schedule",
+                "href": "#s-schedule"
+            },
+            {
+                "label": "Questions",
+                "href": "#s-faq"
+            }
+        ]
+    },
+    "pages": [
+        {
+            "id": "p-home",
+            "slug": "/",
+            "title": "Home",
+            "seo": {
+                "description": ""
+            },
+            "sections": [
+                {
+                    "id": "s-hero",
+                    "type": "hero",
+                    "variant": "centered",
+                    "props": {
+                        "eyebrow": "You are invited",
+                        "heading": "Let's celebrate",
+                        "text": "Food, music and the people we love most. Join us for a night to remember.",
+                        "primary": {
+                            "label": "RSVP",
+                            "href": "#s-rsvp"
+                        },
+                        "secondary": {
+                            "label": "Schedule",
+                            "href": "#s-schedule"
+                        },
+                        "note": "Date and time  ·  Address",
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-story",
+                    "type": "text",
+                    "variant": "center",
+                    "props": {
+                        "eyebrow": "About",
+                        "heading": "The plan",
+                        "body": "Come as you are, bring your dancing shoes and your appetite.\n\nLet us know you are coming so we can plan food and drinks.",
+                        "tone": "alt"
+                    }
+                },
+                {
+                    "id": "s-schedule",
+                    "type": "schedule",
+                    "variant": "list",
+                    "props": {
+                        "eyebrow": "Schedule",
+                        "heading": "The day",
+                        "date": "Date and time",
+                        "location": "Address",
+                        "tone": "default"
+                    },
+                    "items": [
+                        {
+                            "id": "s-schedule-1",
+                            "time": "19:00",
+                            "title": "Arrivals",
+                            "text": "Welcome drinks."
+                        },
+                        {
+                            "id": "s-schedule-2",
+                            "time": "20:00",
+                            "title": "Dinner"
+                        },
+                        {
+                            "id": "s-schedule-3",
+                            "time": "21:30",
+                            "title": "Music and dancing"
+                        }
+                    ]
+                },
+                {
+                    "id": "s-faq",
+                    "type": "faq",
+                    "variant": "centered",
+                    "props": {
+                        "eyebrow": "FAQ",
+                        "heading": "Questions, answered",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-faq-1",
+                            "question": "Can I bring someone?",
+                            "answer": "Of course, just let us know when you RSVP."
+                        },
+                        {
+                            "id": "s-faq-2",
+                            "question": "Is there a dress code?",
+                            "answer": "Dress to celebrate."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-rsvp",
+                    "type": "cta",
+                    "variant": "band",
+                    "props": {
+                        "heading": "Will you join us?",
+                        "text": "Let us know if you can make it.",
+                        "link": {
+                            "label": "RSVP",
+                            "href": "mailto:hello@example.com"
+                        },
+                        "tone": "primary"
+                    }
+                }
+            ]
+        }
+    ],
+    "footer": {
+        "text": "",
+        "social": []
+    }
+}

@@ -1,0 +1,183 @@
+{
+    "schema": 1,
+    "site": {
+        "name": "Artist",
+        "lang": "en"
+    },
+    "theme": {
+        "colors": {
+            "primary": "#9a5f33",
+            "background": "#f6f0e6",
+            "text": "#2b2118",
+            "surface": "#fffaf2"
+        },
+        "fonts": {
+            "heading": "dm-serif",
+            "body": "dm-sans"
+        },
+        "radius": "md"
+    },
+    "nav": {
+        "links": [
+            {
+                "label": "Work",
+                "href": "#s-work"
+            },
+            {
+                "label": "Services",
+                "href": "#s-services"
+            },
+            {
+                "label": "About",
+                "href": "#s-about"
+            },
+            {
+                "label": "Contact",
+                "href": "#s-contact"
+            }
+        ],
+        "cta": {
+            "label": "Enquire about a work",
+            "href": "#s-contact"
+        }
+    },
+    "pages": [
+        {
+            "id": "p-home",
+            "slug": "/",
+            "title": "Home",
+            "seo": {
+                "description": ""
+            },
+            "sections": [
+                {
+                    "id": "s-hero",
+                    "type": "hero",
+                    "variant": "minimal",
+                    "props": {
+                        "eyebrow": "Artist",
+                        "heading": "Paintings about light, place and memory",
+                        "text": "Original works, commissions and limited edition prints.",
+                        "primary": {
+                            "label": "Enquire about a work",
+                            "href": "#s-contact"
+                        },
+                        "secondary": {
+                            "label": "See the work",
+                            "href": "#s-work"
+                        },
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-work",
+                    "type": "gallery",
+                    "variant": "mosaic",
+                    "props": {
+                        "eyebrow": "Work",
+                        "heading": "Selected work",
+                        "tone": "alt"
+                    },
+                    "items": []
+                },
+                {
+                    "id": "s-services",
+                    "type": "features",
+                    "variant": "numbered",
+                    "props": {
+                        "eyebrow": "Services",
+                        "heading": "How I can help",
+                        "tone": "default"
+                    },
+                    "items": [
+                        {
+                            "id": "s-services-1",
+                            "title": "Original works",
+                            "text": "One-of-a-kind pieces available to collect."
+                        },
+                        {
+                            "id": "s-services-2",
+                            "title": "Commissions",
+                            "text": "A work made for you, from first sketch to final piece."
+                        },
+                        {
+                            "id": "s-services-3",
+                            "title": "Prints",
+                            "text": "Limited editions printed on archival paper."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-about",
+                    "type": "text",
+                    "variant": "image",
+                    "props": {
+                        "eyebrow": "About",
+                        "heading": "Artist statement",
+                        "body": "My work begins outdoors, with quick studies made on location, and comes together slowly in the studio.\n\nI am interested in how a place feels more than how it looks.",
+                        "tone": "alt"
+                    }
+                },
+                {
+                    "id": "s-faq",
+                    "type": "faq",
+                    "variant": "split",
+                    "props": {
+                        "eyebrow": "FAQ",
+                        "heading": "Questions, answered",
+                        "tone": "default"
+                    },
+                    "items": [
+                        {
+                            "id": "s-faq-1",
+                            "question": "Are you available for new work?",
+                            "answer": "Yes. Send a short note about your project, dates and budget and I will reply within a couple of days."
+                        },
+                        {
+                            "id": "s-faq-2",
+                            "question": "How does pricing work?",
+                            "answer": "Most projects are quoted up front based on scope. Ask for a quote and I will send one with no obligation."
+                        },
+                        {
+                            "id": "s-faq-3",
+                            "question": "Do you travel?",
+                            "answer": "Often. Tell me where and when and I will let you know."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-cta",
+                    "type": "cta",
+                    "variant": "split",
+                    "props": {
+                        "heading": "Have a project in mind?",
+                        "text": "Tell me about it and I will reply within a couple of days.",
+                        "link": {
+                            "label": "Enquire about a work",
+                            "href": "#s-contact"
+                        },
+                        "tone": "primary"
+                    }
+                },
+                {
+                    "id": "s-contact",
+                    "type": "contact",
+                    "variant": "simple",
+                    "props": {
+                        "eyebrow": "Contact",
+                        "heading": "Get in touch",
+                        "text": "We would love to hear from you.",
+                        "email": "hello@example.com",
+                        "phone": "+1 555 0100",
+                        "address": "12 Example Street\nYour town",
+                        "tone": "alt"
+                    }
+                }
+            ]
+        }
+    ],
+    "footer": {
+        "text": "",
+        "social": []
+    }
+}

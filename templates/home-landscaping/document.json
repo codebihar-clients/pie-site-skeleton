@@ -1,0 +1,200 @@
+{
+    "schema": 1,
+    "site": {
+        "name": "Landscaping",
+        "lang": "en"
+    },
+    "theme": {
+        "colors": {
+            "primary": "#58682b",
+            "background": "#f4f2e9",
+            "text": "#23261a",
+            "surface": "#fbfaf4"
+        },
+        "fonts": {
+            "heading": "fraunces",
+            "body": "manrope"
+        },
+        "radius": "md"
+    },
+    "nav": {
+        "links": [
+            {
+                "label": "Services",
+                "href": "#s-services"
+            },
+            {
+                "label": "About",
+                "href": "#s-about"
+            },
+            {
+                "label": "Contact",
+                "href": "#s-contact"
+            }
+        ],
+        "cta": {
+            "label": "Get a quote",
+            "href": "#s-contact"
+        }
+    },
+    "pages": [
+        {
+            "id": "p-home",
+            "slug": "/",
+            "title": "Home",
+            "seo": {
+                "description": ""
+            },
+            "sections": [
+                {
+                    "id": "s-hero",
+                    "type": "hero",
+                    "variant": "split",
+                    "props": {
+                        "eyebrow": "Garden design and landscaping",
+                        "heading": "Gardens made for living",
+                        "text": "Design, landscaping and maintenance for gardens of every size.",
+                        "primary": {
+                            "label": "Get a quote",
+                            "href": "#s-contact"
+                        },
+                        "secondary": {
+                            "label": "Our services",
+                            "href": "#s-services"
+                        },
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-services",
+                    "type": "features",
+                    "variant": "grid",
+                    "props": {
+                        "eyebrow": "Services",
+                        "heading": "What we do",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-services-1",
+                            "title": "Garden design",
+                            "text": "Plans that suit how you want to use your space."
+                        },
+                        {
+                            "id": "s-services-2",
+                            "title": "Landscaping",
+                            "text": "Patios, paths, decking and planting."
+                        },
+                        {
+                            "id": "s-services-3",
+                            "title": "Maintenance",
+                            "text": "Regular care to keep your garden at its best."
+                        },
+                        {
+                            "id": "s-services-4",
+                            "title": "Tree care",
+                            "text": "Pruning and removal by trained staff."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-about",
+                    "type": "text",
+                    "variant": "image",
+                    "props": {
+                        "eyebrow": "About",
+                        "heading": "Our approach",
+                        "body": "We design gardens that look good in every season and are easy to look after.\n\nWe will walk the space with you and listen before suggesting anything.",
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-process",
+                    "type": "steps",
+                    "variant": "row",
+                    "props": {
+                        "eyebrow": "How it works",
+                        "heading": "Getting started is easy",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-process-1",
+                            "title": "Request a quote",
+                            "text": "Tell us what you need."
+                        },
+                        {
+                            "id": "s-process-2",
+                            "title": "We visit",
+                            "text": "We take a look and agree the work and price."
+                        },
+                        {
+                            "id": "s-process-3",
+                            "title": "Job done",
+                            "text": "Tidy, reliable work, on time."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-faq",
+                    "type": "faq",
+                    "variant": "split",
+                    "props": {
+                        "eyebrow": "FAQ",
+                        "heading": "Questions, answered",
+                        "tone": "default"
+                    },
+                    "items": [
+                        {
+                            "id": "s-faq-1",
+                            "question": "Which areas do you cover?",
+                            "answer": "We cover the local area and surrounding towns. Get in touch and we will confirm."
+                        },
+                        {
+                            "id": "s-faq-2",
+                            "question": "Do you give free quotes?",
+                            "answer": "Yes. We will visit or talk it through and give you a clear, written quote."
+                        },
+                        {
+                            "id": "s-faq-3",
+                            "question": "Are you insured?",
+                            "answer": "Yes, fully insured, and all work is guaranteed."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-cta",
+                    "type": "cta",
+                    "variant": "band",
+                    "props": {
+                        "heading": "Ready when you are",
+                        "text": "Tell us what you need and we will get back to you quickly.",
+                        "link": {
+                            "label": "Get a quote",
+                            "href": "#s-contact"
+                        },
+                        "tone": "inverse"
+                    }
+                },
+                {
+                    "id": "s-contact",
+                    "type": "contact",
+                    "variant": "simple",
+                    "props": {
+                        "eyebrow": "Contact",
+                        "heading": "Get in touch",
+                        "text": "We would love to hear from you.",
+                        "email": "hello@example.com",
+                        "phone": "+1 555 0100",
+                        "address": "12 Example Street\nYour town",
+                        "tone": "alt"
+                    }
+                }
+            ]
+        }
+    ],
+    "footer": {
+        "text": "",
+        "social": []
+    }
+}

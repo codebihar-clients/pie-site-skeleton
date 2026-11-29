@@ -1,0 +1,10 @@
+{
+    "name": "Bookstore",
+    "description": "New fiction, non-fiction and children's books, chosen by people who love to read.",
+    "type": "retail",
+    "type_label": "Retail",
+    "subtype": "bookstore",
+    "subtype_label": "Bookstore",
+    "sort": 92,
+    "preview": "preview.jpg"
+}

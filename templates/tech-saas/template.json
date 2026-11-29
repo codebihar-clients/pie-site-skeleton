@@ -1,0 +1,10 @@
+{
+    "name": "SaaS",
+    "description": "One place for your team's projects, docs and decisions.",
+    "type": "tech",
+    "type_label": "Tech",
+    "subtype": "saas",
+    "subtype_label": "SaaS",
+    "sort": 121,
+    "preview": "preview.jpg"
+}

@@ -1,0 +1,10 @@
+{
+    "name": "Movers",
+    "description": "Careful, on-time house and office moves, packing included if you need it.",
+    "type": "home",
+    "type_label": "Home Services",
+    "subtype": "movers",
+    "subtype_label": "Movers",
+    "sort": 85,
+    "preview": "preview.jpg"
+}

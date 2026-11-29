@@ -1,0 +1,10 @@
+{
+    "name": "Videographer",
+    "description": "Brand films, weddings and events, shot and edited with care.",
+    "type": "creative",
+    "type_label": "Creative",
+    "subtype": "videographer",
+    "subtype_label": "Videographer",
+    "sort": 44,
+    "preview": "preview.jpg"
+}

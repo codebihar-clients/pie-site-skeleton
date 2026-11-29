@@ -1,0 +1,10 @@
+{
+    "name": "Catering",
+    "description": "Catering for weddings, offices and celebrations, cooked fresh and served beautifully.",
+    "type": "food",
+    "type_label": "Food & Drink",
+    "subtype": "catering",
+    "subtype_label": "Catering",
+    "sort": 14,
+    "preview": "preview.jpg"
+}

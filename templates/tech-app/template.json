@@ -1,0 +1,10 @@
+{
+    "name": "App landing page",
+    "description": "Plan, track and finish what matters, all from one beautifully simple app.",
+    "type": "tech",
+    "type_label": "Tech",
+    "subtype": "app",
+    "subtype_label": "App landing page",
+    "sort": 120,
+    "preview": "preview.jpg"
+}

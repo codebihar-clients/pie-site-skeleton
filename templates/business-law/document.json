@@ -1,0 +1,200 @@
+{
+    "schema": 1,
+    "site": {
+        "name": "Law firm",
+        "lang": "en"
+    },
+    "theme": {
+        "colors": {
+            "primary": "#14397d",
+            "background": "#f7f6f2",
+            "text": "#101827",
+            "surface": "#ffffff"
+        },
+        "fonts": {
+            "heading": "dm-serif",
+            "body": "inter"
+        },
+        "radius": "sm"
+    },
+    "nav": {
+        "links": [
+            {
+                "label": "Services",
+                "href": "#s-services"
+            },
+            {
+                "label": "About",
+                "href": "#s-about"
+            },
+            {
+                "label": "Contact",
+                "href": "#s-contact"
+            }
+        ],
+        "cta": {
+            "label": "Request a consultation",
+            "href": "#s-contact"
+        }
+    },
+    "pages": [
+        {
+            "id": "p-home",
+            "slug": "/",
+            "title": "Home",
+            "seo": {
+                "description": ""
+            },
+            "sections": [
+                {
+                    "id": "s-hero",
+                    "type": "hero",
+                    "variant": "split",
+                    "props": {
+                        "eyebrow": "Solicitors and legal advisors",
+                        "heading": "Practical legal advice you can rely on",
+                        "text": "We help people and businesses through contracts, disputes and life's big moments, clearly and calmly.",
+                        "primary": {
+                            "label": "Request a consultation",
+                            "href": "#s-contact"
+                        },
+                        "secondary": {
+                            "label": "Our services",
+                            "href": "#s-services"
+                        },
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-services",
+                    "type": "features",
+                    "variant": "grid",
+                    "props": {
+                        "eyebrow": "Services",
+                        "heading": "What we do",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-services-1",
+                            "title": "Business law",
+                            "text": "Contracts, company matters and commercial agreements."
+                        },
+                        {
+                            "id": "s-services-2",
+                            "title": "Property",
+                            "text": "Buying, selling, leases and property disputes."
+                        },
+                        {
+                            "id": "s-services-3",
+                            "title": "Family",
+                            "text": "Separation, children and financial arrangements handled with care."
+                        },
+                        {
+                            "id": "s-services-4",
+                            "title": "Wills and estates",
+                            "text": "Wills, powers of attorney and probate."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-about",
+                    "type": "text",
+                    "variant": "image",
+                    "props": {
+                        "eyebrow": "About",
+                        "heading": "Straight answers",
+                        "body": "Legal matters are stressful. We explain your options in plain language and give you a clear view of costs from the start.\n\nEvery client works with a named lawyer who stays with the matter throughout.",
+                        "tone": "default"
+                    }
+                },
+                {
+                    "id": "s-process",
+                    "type": "steps",
+                    "variant": "row",
+                    "props": {
+                        "eyebrow": "How it works",
+                        "heading": "Getting started is easy",
+                        "tone": "alt"
+                    },
+                    "items": [
+                        {
+                            "id": "s-process-1",
+                            "title": "Talk",
+                            "text": "A short call to understand what you need."
+                        },
+                        {
+                            "id": "s-process-2",
+                            "title": "Plan",
+                            "text": "A clear proposal with scope, timeline and price."
+                        },
+                        {
+                            "id": "s-process-3",
+                            "title": "Deliver",
+                            "text": "We do the work and keep you updated at every step."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-faq",
+                    "type": "faq",
+                    "variant": "split",
+                    "props": {
+                        "eyebrow": "FAQ",
+                        "heading": "Questions, answered",
+                        "tone": "default"
+                    },
+                    "items": [
+                        {
+                            "id": "s-faq-1",
+                            "question": "How do we get started?",
+                            "answer": "Book a short call. We will listen, ask a few questions and follow up with a clear proposal."
+                        },
+                        {
+                            "id": "s-faq-2",
+                            "question": "Do you work with small businesses?",
+                            "answer": "Yes. We work with teams of every size and shape the work to fit your stage and budget."
+                        },
+                        {
+                            "id": "s-faq-3",
+                            "question": "How do you charge?",
+                            "answer": "Most work is quoted as a fixed project price, ongoing support is billed monthly. No surprises."
+                        }
+                    ]
+                },
+                {
+                    "id": "s-cta",
+                    "type": "cta",
+                    "variant": "band",
+                    "props": {
+                        "heading": "Ready when you are",
+                        "text": "Tell us what you need and we will get back to you quickly.",
+                        "link": {
+                            "label": "Request a consultation",
+                            "href": "#s-contact"
+                        },
+                        "tone": "inverse"
+                    }
+                },
+                {
+                    "id": "s-contact",
+                    "type": "contact",
+                    "variant": "simple",
+                    "props": {
+                        "eyebrow": "Contact",
+                        "heading": "Get in touch",
+                        "text": "We would love to hear from you.",
+                        "email": "hello@example.com",
+                        "phone": "+1 555 0100",
+                        "address": "12 Example Street\nYour town",
+                        "tone": "alt"
+                    }
+                }
+            ]
+        }
+    ],
+    "footer": {
+        "text": "",
+        "social": []
+    }
+}

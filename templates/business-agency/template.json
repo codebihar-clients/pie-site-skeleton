@@ -1,0 +1,10 @@
+{
+    "name": "Agency",
+    "description": "A small, senior team turning ambitious ideas into websites, products and identities that work.",
+    "type": "business",
+    "type_label": "Business",
+    "subtype": "agency",
+    "subtype_label": "Agency",
+    "sort": 0,
+    "preview": "preview.jpg"
+}
