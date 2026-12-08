@@ -2632,16 +2632,16 @@
         },
         {
             "name": "piehost/site-runtime",
-            "version": "v1.2.0",
+            "version": "v1.3.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/codebihar-clients/pie-site-runtime.git",
-                "reference": "441028c701f72d41c3e57a5f17103f5b4daf0fae"
+                "reference": "bbf8cc10e198d1e16b138432df75dac4bd7faae2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/codebihar-clients/pie-site-runtime/zipball/441028c701f72d41c3e57a5f17103f5b4daf0fae",
-                "reference": "441028c701f72d41c3e57a5f17103f5b4daf0fae",
+                "url": "https://api.github.com/repos/codebihar-clients/pie-site-runtime/zipball/bbf8cc10e198d1e16b138432df75dac4bd7faae2",
+                "reference": "bbf8cc10e198d1e16b138432df75dac4bd7faae2",
                 "shasum": ""
             },
             "require": {
@@ -2667,7 +2667,7 @@
                 "proprietary"
             ],
             "description": "Renders Pie.host site documents (pages, sections, theme) inside a Laravel app.",
-            "time": "2026-12-03T08:29:50+00:00"
+            "time": "2026-12-08T00:55:23+00:00"
         },
         {
             "name": "psr/clock",
